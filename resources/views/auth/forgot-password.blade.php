@@ -1,4 +1,4 @@
-@extends('layouts.app3')
+﻿@extends('layouts.app3')
 
 @section('content')
 <div class="password-recovery-container">
@@ -189,7 +189,7 @@
     /* Estilos generales */
     .password-recovery-container {
         min-height: 100vh;
-        background: linear-gradient(145deg, #1a0f0a 0%, #2d1e15 50%, #3b2a20 100%);
+        background: linear-gradient(145deg, #1d3557 0%, #1d3557 50%, #1d3557 100%);
         position: relative;
         overflow: hidden;
         font-family: 'Poppins', 'Segoe UI', sans-serif;
@@ -250,7 +250,7 @@
     .cup-handle {
         width: 25px;
         height: 40px;
-        border: 8px solid #6F4E37;
+        border: 8px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
         position: absolute;
@@ -285,7 +285,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.4;
         animation: float-bean 15s infinite linear;
@@ -351,7 +351,7 @@
 
     .main-icon {
         font-size: 4rem;
-        color: #8B4513;
+        color: #457b9d;
         animation: float 3s ease-in-out infinite;
     }
 
@@ -403,7 +403,7 @@
     }
 
     .card-header-modern {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 18px 25px;
         font-size: 1.2rem;
@@ -498,7 +498,7 @@
     }
 
     .btn-primary-lg {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 15px 20px;
         border-radius: 15px;
@@ -532,22 +532,22 @@
     .form-control-modern {
         flex: 1;
         padding: 12px 15px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 12px;
         font-size: 0.9rem;
         background: white;
-        color: #3E2723;
+        color: #1d3557;
         transition: all 0.3s ease;
     }
 
     .form-control-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1);
     }
 
     .btn-copy-modern {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         padding: 12px 20px;
@@ -568,7 +568,7 @@
     .divider-modern {
         border: none;
         height: 2px;
-        background: linear-gradient(90deg, transparent, #E8D5C0, transparent);
+        background: linear-gradient(90deg, transparent, #a8dadc, transparent);
         margin: 25px 0;
     }
 
@@ -592,7 +592,7 @@
 
     /* Estilos del formulario */
     .form-label-modern {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         margin-bottom: 8px;
         display: flex;
@@ -607,7 +607,7 @@
     .form-control-modern {
         width: 100%;
         padding: 15px 20px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1rem;
         background: white;
@@ -616,7 +616,7 @@
 
     .form-control-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
     }
 
     .form-control-modern.is-invalid {
@@ -636,7 +636,7 @@
         left: 50%;
         width: 0;
         height: 3px;
-        background: linear-gradient(90deg, #8B4513, #C97C5D);
+        background: linear-gradient(90deg, #457b9d, #a8dadc);
         transition: all 0.3s ease;
         transform: translateX(-50%);
         border-radius: 3px;
@@ -699,7 +699,7 @@
     }
 
     .btn-primary-modern {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         padding: 15px 20px;
@@ -723,7 +723,7 @@
     }
 
     .btn-link-modern {
-        color: #8B4513;
+        color: #457b9d;
         text-decoration: none;
         font-weight: 500;
         transition: all 0.3s ease;
@@ -735,7 +735,7 @@
     }
 
     .btn-link-modern:hover {
-        color: #5D4037;
+        color: #457b9d;
         transform: translateX(-5px);
     }
 
@@ -844,7 +844,7 @@ function copyLink(button) {
             
             setTimeout(() => {
                 button.innerHTML = originalHTML;
-                button.style.background = 'linear-gradient(135deg, #8B4513 0%, #A0522D 100%)';
+                button.style.background = 'linear-gradient(135deg, #457b9d 0%, #457b9d 100%)';
             }, 2000);
         })
         .catch(err => {

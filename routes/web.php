@@ -25,7 +25,17 @@ Route::get('/password/reset/{token}', [PasswordResetController::class, 'showRese
 Route::post('/password/reset', [PasswordResetController::class, 'resetPassword'])->name('password.update');
 Route::get('/password/show-link/{token}', [PasswordResetController::class, 'showGeneratedLink'])->name('password.show.link');
 
-// Rutas para invitados (tipo 1)
+// Ruta temporal de diagnóstico - BORRAR DESPUÉS
+Route::get('/debug-usuarios', function() {
+    $todos = App\Models\Usuarios::all()->map(fn($u) => [
+        'nombre'    => $u->nombre,
+        'user_tipo' => $u->user_tipo,
+        'php_type'  => gettype($u->user_tipo),
+    ]);
+    return response()->json($todos);
+})->middleware('auth:usuarios');
+
+// Rutas para repartidores (tipo 1)
 Route::middleware(['auth:usuarios', 'check.user.type:1'])->group(function () {
     Route::get('/inicio', [LibrosController::class, 'inicioInv'])->name('inicio.invitado');
 });
@@ -44,9 +54,14 @@ Route::middleware(['auth:usuarios'])->group(function () {
     Route::get('/ventas/ticket/{id}', [CarritoController::class, 'ticket'])->name('ventas.ticket');
 });
 
-// Rutas para empleados (tipo 0)
+// Rutas para administradores (tipo 0)
 Route::middleware(['auth:usuarios', 'check.user.type:0'])->group(function () {
-    // Rutas de libros para empleados
+    // Rutas de libros para administradores
+
+    // Dentro del grupo de administradores (check.user.type:0)
+    Route::get('/cargas', [App\Http\Controllers\CargaRepartidorController::class, 'index'])->name('cargas.index');
+    Route::post('/cargas', [App\Http\Controllers\CargaRepartidorController::class, 'store'])->name('cargas.store');
+
     Route::get('/libros/crear', [LibrosController::class, 'crear'])->name('libros.crear');
     Route::post('/libros/store', [LibrosController::class, 'store'])->name('libros.store');
     Route::get('/libros/leer', [LibrosController::class, 'leer'])->name('libros.leer');
@@ -56,7 +71,7 @@ Route::middleware(['auth:usuarios', 'check.user.type:0'])->group(function () {
     Route::get('/libros/inicio', [LibrosController::class, 'inicio'])->name('libros.inicio');
     Route::get('/libros/consultar', [LibrosController::class, 'consultar'])->name('libros.consultar');
     
-    // Rutas de productos para empleados
+    // Rutas de productos para administradores
     Route::get('/productos/crear', [ProductosController::class, 'crear'])->name('productos.crear');
     Route::get('/productos/leer', [ProductosController::class, 'leer'])->name('productos.leer');
     Route::post('/productos/store', [ProductosController::class, 'store'])->name('productos.store');
@@ -66,7 +81,7 @@ Route::middleware(['auth:usuarios', 'check.user.type:0'])->group(function () {
     Route::get('/inventario', [ProductosController::class, 'inventario'])->name('inventario.index');
     Route::post('/inventario/actualizar', [ProductosController::class, 'actualizarStock'])->name('inventario.actualizar');
     
-    // Rutas para backups (solo empleados)
+    // Rutas para backups (solo administradores)
     Route::get('/backups', [BackupController::class, 'index'])->name('backups.index');
     Route::get('/backups/create', [BackupController::class, 'createBackupForm'])->name('backups.create');
     Route::post('/backups', [BackupController::class, 'createBackup'])->name('backups.store');
@@ -83,13 +98,21 @@ Route::middleware(['auth:usuarios', 'check.user.type:0'])->group(function () {
     Route::post('/backups/verify-password-download', [BackupController::class, 'verifyPasswordDownload'])->name('backups.verify-password-download');
     Route::post('/backups/verify-password-delete', [BackupController::class, 'verifyPasswordDelete'])->name('backups.verify-password-delete');
     
-    // Rutas de ventas (solo empleados)
+    // Rutas de ventas (solo administradores)
     Route::get('/ventas', [App\Http\Controllers\VentasController::class, 'index'])->name('ventas.index');
-    Route::get('/ventas/{id}', [App\Http\Controllers\VentasController::class, 'show'])->name('ventas.show');
-    Route::get('/ventas/mesas/disponibles', [App\Http\Controllers\VentasController::class, 'mesasDisponibles'])->name('ventas.mesas.disponibles');
     Route::get('/ventas/reportes', [App\Http\Controllers\VentasController::class, 'reportes'])->name('ventas.reportes');
+    Route::get('/ventas/mesas/disponibles', [App\Http\Controllers\VentasController::class, 'mesasDisponibles'])->name('ventas.mesas.disponibles');
+    Route::get('/ventas/{id}', [App\Http\Controllers\VentasController::class, 'show'])->name('ventas.show');
     
-    // Rutas de registro (solo empleados)
+    // Rutas de registro (solo administradores)
     Route::get('/libros/registrarse', [RegistrarseController::class, 'registrarse'])->name('libros.registrarse');
     Route::post('/libros/registrarse', [RegistrarseController::class, 'registrar'])->name('libros.registrar');
+
+    // Rutas de insumos (solo administradores)
+    Route::get('/insumos/crear', [App\Http\Controllers\InsumosController::class, 'crear'])->name('insumos.crear');
+    Route::post('/insumos/store', [App\Http\Controllers\InsumosController::class, 'store'])->name('insumos.store');
+    Route::get('/insumos/leer', [App\Http\Controllers\InsumosController::class, 'leer'])->name('insumos.leer');
+    Route::get('/insumos/eliminar', [App\Http\Controllers\InsumosController::class, 'eliminar'])->name('insumos.eliminar');
+    Route::post('/insumos/destroy', [App\Http\Controllers\InsumosController::class, 'destroy'])->name('insumos.destroy');
+    Route::put('/insumos/{id}', [App\Http\Controllers\InsumosController::class, 'update'])->name('insumos.update');
 });

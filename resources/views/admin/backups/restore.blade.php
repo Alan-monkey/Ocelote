@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="backup-restore-container">
@@ -298,7 +298,7 @@
     .cup-handle {
         width: 25px;
         height: 40px;
-        border: 8px solid #6F4E37;
+        border: 8px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
         position: absolute;
@@ -333,7 +333,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.4;
         animation: float-bean 15s infinite linear;
@@ -371,7 +371,7 @@
     }
 
     .restore-card-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -485,13 +485,13 @@
     .form-label-modern {
         display: block;
         margin-bottom: 10px;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         font-size: 1rem;
     }
 
     .form-label-modern i {
-        color: #8B4513;
+        color: #457b9d;
         margin-right: 8px;
     }
 
@@ -502,7 +502,7 @@
     .form-select-modern {
         width: 100%;
         padding: 16px 20px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1rem;
         background: white;
@@ -513,7 +513,7 @@
 
     .form-select-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
     }
 
@@ -522,7 +522,7 @@
         right: 20px;
         top: 50%;
         transform: translateY(-50%);
-        color: #8B4513;
+        color: #457b9d;
         pointer-events: none;
     }
 
@@ -531,11 +531,11 @@
         background: linear-gradient(145deg, #fff9f0, #f5e6d3);
         border-radius: 20px;
         overflow: hidden;
-        border: 1px solid #E8D5C0;
+        border: 1px solid #a8dadc;
     }
 
     .info-card-header {
-        background: linear-gradient(145deg, #f0e4d5, #e8d5c0);
+        background: linear-gradient(145deg, #f1faee, #a8dadc);
         padding: 15px 20px;
         display: flex;
         align-items: center;
@@ -543,13 +543,13 @@
     }
 
     .info-card-header i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.3rem;
     }
 
     .info-card-header h5 {
         margin: 0;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
     }
 
@@ -559,7 +559,7 @@
 
     .backup-details p {
         margin-bottom: 8px;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     /* Colecciones */
@@ -570,8 +570,8 @@
 
     .btn-toolbar {
         background: white;
-        border: 2px solid #8B4513;
-        color: #8B4513;
+        border: 2px solid #457b9d;
+        color: #457b9d;
         padding: 8px 16px;
         border-radius: 12px;
         font-size: 0.9rem;
@@ -583,13 +583,13 @@
     }
 
     .btn-toolbar:hover {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         transform: translateY(-2px);
     }
 
     .collections-list {
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         padding: 15px;
         max-height: 300px;
@@ -598,7 +598,7 @@
     }
 
     .text-muted-placeholder {
-        color: #B2967D;
+        color: #a8dadc;
         text-align: center;
         padding: 30px;
     }
@@ -616,16 +616,16 @@
 
     .collection-checkbox {
         margin-right: 10px;
-        accent-color: #8B4513;
+        accent-color: #457b9d;
     }
 
     .selected-count {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 500;
     }
 
     .selected-count span {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         padding: 3px 10px;
         border-radius: 15px;
@@ -641,14 +641,14 @@
 
     .mode-option {
         background: white;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         padding: 15px;
         transition: all 0.3s ease;
     }
 
     .mode-option:hover {
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 5px 15px rgba(139, 69, 19, 0.1);
     }
 
@@ -664,7 +664,7 @@
 
     .mode-title {
         font-weight: 700;
-        color: #8B4513;
+        color: #457b9d;
         margin-bottom: 5px;
         display: flex;
         align-items: center;
@@ -672,7 +672,7 @@
     }
 
     .mode-description {
-        color: #5D4037;
+        color: #457b9d;
         font-size: 0.9rem;
     }
 
@@ -720,7 +720,7 @@
     .alert-content ul {
         margin: 0;
         padding-left: 20px;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     /* Botones de acción */
@@ -836,7 +836,7 @@
     .warning-item ul {
         margin: 10px 0 0;
         padding-left: 20px;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .tips-section {
@@ -850,7 +850,7 @@
         align-items: center;
         gap: 8px;
         margin-bottom: 15px;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
     }
 
@@ -859,7 +859,7 @@
         align-items: center;
         gap: 8px;
         margin-bottom: 10px;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     /* Responsive */

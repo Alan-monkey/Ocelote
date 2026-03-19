@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="coffee-search-container">
@@ -145,7 +145,7 @@
 <style>
     .coffee-search-container {
         min-height: 100vh;
-        background: linear-gradient(135deg, #f8f4f0 0%, #f5f1e8 50%, #f0e6d6 100%);
+        background: linear-gradient(135deg, #f1faee 0%, #f5f1e8 50%, #f0e6d6 100%);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -169,7 +169,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 15s infinite linear;
@@ -210,7 +210,7 @@
     .magnifier-glass {
         width: 60px;
         height: 60px;
-        border: 8px solid #8B4513;
+        border: 8px solid #457b9d;
         border-radius: 50%;
         position: relative;
     }
@@ -221,7 +221,7 @@
         right: -25px;
         width: 40px;
         height: 8px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 4px;
         transform: rotate(45deg);
     }
@@ -265,7 +265,7 @@
     .search-icon {
         width: 80px;
         height: 80px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border-radius: 50%;
         display: flex;
         align-items: center;
@@ -280,7 +280,7 @@
     }
 
     .search-header h1 {
-        color: #5D4037;
+        color: #457b9d;
         font-size: 2rem;
         font-weight: 700;
         margin-bottom: 0.5rem;
@@ -311,7 +311,7 @@
         left: 15px;
         top: 50%;
         transform: translateY(-50%);
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.1rem;
         z-index: 2;
         transition: all 0.3s ease;
@@ -325,14 +325,14 @@
         font-size: 1.1rem;
         background: white;
         transition: all 0.3s ease;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         text-align: center;
     }
 
     .form-control:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1);
         transform: translateY(-2px);
     }
@@ -344,7 +344,7 @@
         font-size: 0.8rem;
         background: white;
         padding: 0 8px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .input-label {
@@ -380,7 +380,7 @@
     .search-btn {
         width: 100%;
         padding: 15px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         border-radius: 12px;
@@ -399,7 +399,7 @@
     .search-btn:hover {
         transform: translateY(-3px);
         box-shadow: 0 8px 25px rgba(139, 69, 19, 0.4);
-        background: linear-gradient(135deg, #A0522D 0%, #8B4513 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
     }
 
     .search-btn:active {
@@ -426,14 +426,14 @@
     }
 
     .info-item i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.2rem;
         margin-top: 2px;
         flex-shrink: 0;
     }
 
     .info-item h4 {
-        color: #5D4037;
+        color: #457b9d;
         margin: 0 0 4px 0;
         font-size: 0.95rem;
     }
@@ -453,7 +453,7 @@
     }
 
     .nav-link {
-        color: #8B4513;
+        color: #457b9d;
         text-decoration: none;
         font-weight: 500;
         display: inline-flex;
@@ -465,7 +465,7 @@
     }
 
     .nav-link:hover {
-        color: #5D4037;
+        color: #457b9d;
         background: #F5F5F5;
         transform: translateY(-2px);
     }
@@ -505,7 +505,7 @@
     }
 
     .results-placeholder h3 {
-        color: #5D4037;
+        color: #457b9d;
         margin-bottom: 1rem;
         font-size: 1.5rem;
     }
@@ -530,7 +530,7 @@
     }
 
     .feature i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 0.9rem;
     }
 

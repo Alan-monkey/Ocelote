@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="coffee-form-container">
@@ -125,7 +125,7 @@
 <style>
     .coffee-form-container {
         min-height: 100vh;
-        background: linear-gradient(135deg, #f8f4f0 0%, #f5f1e8 50%, #f0e6d6 100%);
+        background: linear-gradient(135deg, #f1faee 0%, #f5f1e8 50%, #f0e6d6 100%);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -149,7 +149,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 15s infinite linear;
@@ -254,7 +254,7 @@
     .header-icon {
         width: 80px;
         height: 80px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border-radius: 50%;
         display: flex;
         align-items: center;
@@ -269,7 +269,7 @@
     }
 
     .form-header h1 {
-        color: #5D4037;
+        color: #457b9d;
         font-size: 2rem;
         font-weight: 700;
         margin-bottom: 0.5rem;
@@ -296,7 +296,7 @@
         left: 15px;
         top: 50%;
         transform: translateY(-50%);
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.1rem;
         z-index: 2;
         transition: all 0.3s ease;
@@ -315,7 +315,7 @@
         font-size: 1rem;
         background: white;
         transition: all 0.3s ease;
-        color: #5D4037;
+        color: #457b9d;
         font-family: inherit;
     }
 
@@ -328,7 +328,7 @@
 
     .form-control:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1);
         transform: translateY(-2px);
     }
@@ -340,7 +340,7 @@
         font-size: 0.8rem;
         background: white;
         padding: 0 8px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .input-label {
@@ -364,7 +364,7 @@
     .submit-btn {
         width: 100%;
         padding: 15px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         border-radius: 12px;
@@ -383,7 +383,7 @@
     .submit-btn:hover {
         transform: translateY(-3px);
         box-shadow: 0 8px 25px rgba(139, 69, 19, 0.4);
-        background: linear-gradient(135deg, #A0522D 0%, #8B4513 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
     }
 
     .submit-btn:active {
@@ -399,7 +399,7 @@
     }
 
     .back-link {
-        color: #8B4513;
+        color: #457b9d;
         text-decoration: none;
         font-weight: 500;
         display: inline-flex;
@@ -409,7 +409,7 @@
     }
 
     .back-link:hover {
-        color: #5D4037;
+        color: #457b9d;
         transform: translateX(-5px);
     }
 
@@ -433,7 +433,7 @@
     .mug-body {
         width: 120px;
         height: 140px;
-        background: linear-gradient(135deg, #6F4E37 0%, #8B5A2B 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #8B5A2B 100%);
         border-radius: 0 0 60px 60px;
         position: relative;
         overflow: hidden;
@@ -446,7 +446,7 @@
         left: 10px;
         right: 10px;
         bottom: 10px;
-        background: linear-gradient(135deg, #4E342E 0%, #3E2723 100%);
+        background: linear-gradient(135deg, #4E342E 0%, #1d3557 100%);
         border-radius: 0 0 50px 50px;
     }
 
@@ -456,7 +456,7 @@
         top: 40px;
         width: 40px;
         height: 60px;
-        border: 12px solid #6F4E37;
+        border: 12px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
     }
@@ -478,7 +478,7 @@
     .bean {
         width: 12px;
         height: 6px;
-        background: #3E2723;
+        background: #1d3557;
         top: 20px;
         left: 30px;
         animation-delay: 0s;

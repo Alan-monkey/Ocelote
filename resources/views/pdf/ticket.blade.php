@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8">
@@ -58,7 +58,7 @@
             font-weight: 800;
             font-size: 22px;
             letter-spacing: -0.5px;
-            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            background: linear-gradient(135deg, #457b9d 0%, #D2691E 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin: 0;
@@ -69,7 +69,7 @@
             font-size: 8px;
             text-transform: uppercase;
             letter-spacing: 1px;
-            color: #A0522D;
+            color: #457b9d;
             opacity: 0.7;
             margin-top: 2px;
         }
@@ -80,7 +80,7 @@
             padding: 8px 12px;
             margin-top: 12px;
             font-size: 10px;
-            color: #5D4037;
+            color: #457b9d;
             display: flex;
             flex-direction: column;
             gap: 3px;
@@ -104,7 +104,7 @@
         .divider-line {
             flex: 1;
             height: 1px;
-            background: linear-gradient(90deg, transparent, #8B4513, #D4AF37, #8B4513, transparent);
+            background: linear-gradient(90deg, transparent, #457b9d, #D4AF37, #457b9d, transparent);
         }
 
         .divider-icon {
@@ -130,7 +130,7 @@
         }
 
         .info-label {
-            color: #8B4513;
+            color: #457b9d;
             font-weight: 600;
             font-size: 11px;
             text-transform: uppercase;
@@ -150,7 +150,7 @@
         /* Tabla de productos */
         .products-title {
             font-weight: 700;
-            color: #8B4513;
+            color: #457b9d;
             margin-bottom: 10px;
             font-size: 12px;
             text-transform: uppercase;
@@ -169,7 +169,7 @@
             text-align: left;
             font-size: 9px;
             text-transform: uppercase;
-            color: #A0522D;
+            color: #457b9d;
             padding-bottom: 6px;
             border-bottom: 1px dashed rgba(139, 69, 19, 0.2);
         }
@@ -185,7 +185,7 @@
         }
 
         .product-qty {
-            color: #8B4513;
+            color: #457b9d;
             font-size: 11px;
             display: block;
         }
@@ -213,17 +213,17 @@
         }
 
         .total-row.final {
-            border-top: 2px solid #8B4513;
+            border-top: 2px solid #457b9d;
             margin-top: 6px;
             padding-top: 10px;
             font-weight: 800;
             font-size: 16px;
-            color: #8B4513;
+            color: #457b9d;
         }
 
         .total-label {
             font-weight: 600;
-            color: #5D4037;
+            color: #457b9d;
         }
 
         .total-value {
@@ -253,7 +253,7 @@
         }
 
         .thank-you-message span {
-            background: linear-gradient(135deg, #8B4513, #D2691E);
+            background: linear-gradient(135deg, #457b9d, #D2691E);
             color: white;
             padding: 8px 24px;
             border-radius: 40px;
@@ -270,7 +270,7 @@
             text-align: center;
             margin-top: 16px;
             font-size: 9px;
-            color: #5D4037;
+            color: #457b9d;
             opacity: 0.7;
         }
 
@@ -322,7 +322,7 @@
         <!-- HEADER CAFETERO -->
         <div class="ticket-header">
             <div class="brand-icon">
-                <i class="fas fa-mug-hot" style="color: #8B4513;"></i>
+                <i class="fas fa-mug-hot" style="color: #457b9d;"></i>
                 <i class="fas fa-seedling" style="color: #D4AF37; font-size: 20px; margin-left: -8px;"></i>
             </div>
             <h1 class="brand-name">COFFESOFT</h1>
@@ -399,7 +399,7 @@
         
         <div class="payment-info" style="background: #f5e6d3; margin-top: -5px;">
             <span><i class="fas fa-undo-alt"></i> CAMBIO</span>
-            <span style="font-weight: 800; color: #8B4513;">${{ number_format($cambio, 2) }}</span>
+            <span style="font-weight: 800; color: #457b9d;">${{ number_format($cambio, 2) }}</span>
         </div>
 
         <!-- DIVISOR CON CAFÉ -->

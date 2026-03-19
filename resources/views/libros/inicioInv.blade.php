@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="coffee-master">
@@ -507,7 +507,7 @@
     .metric-value {
         font-size: 2.8rem;
         font-weight: 800;
-        color: #8B4513;
+        color: #457b9d;
         line-height: 1.2;
     }
 
@@ -530,7 +530,7 @@
 
     .section-tag {
         background: rgba(139, 69, 19, 0.1);
-        color: #8B4513;
+        color: #457b9d;
         padding: 0.3rem 1.2rem;
         border-radius: 30px;
         font-weight: 600;
@@ -545,7 +545,7 @@
     }
 
     .text-gradient {
-        background: linear-gradient(135deg, #8B4513, #D4AF37);
+        background: linear-gradient(135deg, #457b9d, #D4AF37);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
     }
@@ -569,7 +569,7 @@
 
     .feature-card-premium:hover {
         transform: translateY(-10px);
-        box-shadow: 0 30px 50px -10px #8B4513;
+        box-shadow: 0 30px 50px -10px #457b9d;
     }
 
     .card-icon {
@@ -582,7 +582,7 @@
         margin-top: 1.5rem;
         padding-top: 1rem;
         border-top: 1px solid #eee;
-        color: #8B4513;
+        color: #457b9d;
         font-weight: 600;
     }
 
@@ -633,12 +633,12 @@
     }
 
     .cta-card {
-        background: linear-gradient(135deg, #8B4513, #a85e2c);
+        background: linear-gradient(135deg, #457b9d, #a85e2c);
         color: white;
         padding: 4rem 2rem;
         border-radius: 80px;
         text-align: center;
-        box-shadow: 0 30px 50px -10px #8B4513;
+        box-shadow: 0 30px 50px -10px #457b9d;
     }
 
     .cta-glow {
@@ -686,7 +686,7 @@
     }
 
     .modal-btn {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         border: none;
         padding: 1rem 2rem;

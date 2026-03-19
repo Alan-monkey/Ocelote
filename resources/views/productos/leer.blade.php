@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="productos-container">
@@ -136,7 +136,7 @@
     .productos-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Segoe UI', system-ui, sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -234,7 +234,7 @@
         position: absolute;
         width: 15px;
         height: 7px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 20s infinite linear;
@@ -273,7 +273,7 @@
 
     /* ===== HEADER (mismo estilo que backups) ===== */
     .productos-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -361,8 +361,8 @@
     }
 
     .productos-table thead th {
-        background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
-        color: #5D4037;
+        background: linear-gradient(145deg, #f1faee, #f1faee);
+        color: #457b9d;
         font-weight: 600;
         padding: 16px;
         border: none;
@@ -374,7 +374,7 @@
 
     .productos-table thead th i {
         margin-right: 8px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .productos-table tbody tr {
@@ -405,7 +405,7 @@
 
     .producto-nombre-cell i {
         font-size: 1.5rem;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .producto-nombre-cell strong {
@@ -465,7 +465,7 @@
         align-items: center;
         gap: 8px;
         padding: 10px 18px;
-        background: #f0e4d5;
+        background: #f1faee;
         border-radius: 30px;
         color: var(--cafe-medio);
         font-style: italic;

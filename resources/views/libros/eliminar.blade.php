@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="coffee-delete-container">
@@ -605,7 +605,7 @@
     }
 
     .view-link {
-        color: #5D4037;
+        color: #457b9d;
         text-decoration: none;
         font-weight: 500;
         display: inline-flex;
@@ -639,7 +639,7 @@
     .info-icon {
         width: 80px;
         height: 80px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border-radius: 50%;
         display: flex;
         align-items: center;
@@ -653,7 +653,7 @@
     }
 
     .info-content h3 {
-        color: #5D4037;
+        color: #457b9d;
         margin-bottom: 1rem;
         font-size: 1.5rem;
     }
@@ -685,14 +685,14 @@
     }
 
     .alternative i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.2rem;
         margin-top: 2px;
         flex-shrink: 0;
     }
 
     .alternative h4 {
-        color: #5D4037;
+        color: #457b9d;
         margin: 0 0 4px 0;
         font-size: 0.95rem;
     }

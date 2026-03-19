@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="inventario-container">
@@ -164,7 +164,7 @@
 <!-- Modal para ajustar stock -->
 <div id="modalAjuste" class="modal-confirm">
     <div class="modal-content" style="max-width: 450px;">
-        <div class="modal-header" style="background: linear-gradient(135deg, #8B4513, #A0522D);">
+        <div class="modal-header" style="background: linear-gradient(135deg, #457b9d, #457b9d);">
             <div class="modal-icon">
                 <i class="fas fa-boxes"></i>
             </div>
@@ -177,12 +177,12 @@
                 
                 <div class="form-group mb-3">
                     <label class="form-label">Producto</label>
-                    <input type="text" class="form-control" id="ajuste_producto_nombre" readonly style="background: #f8f4f0;">
+                    <input type="text" class="form-control" id="ajuste_producto_nombre" readonly style="background: #f1faee;">
                 </div>
 
                 <div class="form-group mb-3">
                     <label class="form-label">Stock actual</label>
-                    <input type="text" class="form-control" id="ajuste_stock_actual" readonly style="background: #f8f4f0;">
+                    <input type="text" class="form-control" id="ajuste_stock_actual" readonly style="background: #f1faee;">
                 </div>
 
                 <div class="form-group mb-3">
@@ -241,7 +241,7 @@ window.onclick = function(event) {
     .inventario-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Poppins', 'Segoe UI', sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -288,7 +288,7 @@ window.onclick = function(event) {
         position: absolute;
         width: 15px;
         height: 7px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 20s infinite linear;
@@ -326,7 +326,7 @@ window.onclick = function(event) {
 
     /* Header */
     .inventario-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -432,7 +432,7 @@ window.onclick = function(event) {
 
     .resumen-card i {
         font-size: 2.5rem;
-        color: #8B4513;
+        color: #457b9d;
         margin-bottom: 15px;
     }
 
@@ -444,7 +444,7 @@ window.onclick = function(event) {
         display: block;
         font-size: 2rem;
         font-weight: 700;
-        color: #3E2723;
+        color: #1d3557;
     }
 
     .resumen-label {
@@ -462,8 +462,8 @@ window.onclick = function(event) {
     }
 
     .inventario-table thead th {
-        background: #f8f4f0;
-        color: #5D4037;
+        background: #f1faee;
+        color: #457b9d;
         padding: 15px;
         font-weight: 600;
         border-radius: 10px;
@@ -506,17 +506,17 @@ window.onclick = function(event) {
         width: 50px;
         height: 50px;
         border-radius: 10px;
-        background: #f0e4d5;
+        background: #f1faee;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.5rem;
     }
 
     .precio-cell {
         font-weight: 600;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .stock-badge {
@@ -561,7 +561,7 @@ window.onclick = function(event) {
     }
 
     .btn-ajustar {
-        background: linear-gradient(145deg, #8B4513, #A0522D);
+        background: linear-gradient(145deg, #457b9d, #457b9d);
         color: white;
         border: none;
         padding: 8px 15px;
@@ -589,7 +589,7 @@ window.onclick = function(event) {
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         padding: 12px 25px;
         border-radius: 50px;
@@ -640,7 +640,7 @@ window.onclick = function(event) {
     }
 
     .modal-header {
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         padding: 20px;
         text-align: center;
@@ -678,7 +678,7 @@ window.onclick = function(event) {
     }
 
     .btn-confirmar {
-        background: linear-gradient(145deg, #8B4513, #A0522D);
+        background: linear-gradient(145deg, #457b9d, #457b9d);
         border: none;
         padding: 10px 20px;
         border-radius: 10px;
@@ -695,20 +695,20 @@ window.onclick = function(event) {
     .form-control {
         width: 100%;
         padding: 10px 15px;
-        border: 2px solid #e8d5c0;
+        border: 2px solid #a8dadc;
         border-radius: 10px;
         transition: all 0.3s ease;
     }
 
     .form-control:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
     }
 
     .form-label {
         font-weight: 600;
-        color: #5D4037;
+        color: #457b9d;
         margin-bottom: 5px;
         display: block;
     }
@@ -754,7 +754,7 @@ window.onclick = function(event) {
             position: absolute;
             left: 15px;
             font-weight: 600;
-            color: #8B4513;
+            color: #457b9d;
         }
         
         .producto-info-cell {

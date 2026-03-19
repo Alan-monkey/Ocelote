@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="recovery-link-container">
@@ -157,7 +157,7 @@
     /* Estilos generales */
     .recovery-link-container {
         min-height: 100vh;
-        background: linear-gradient(145deg, #1a0f0a 0%, #2d1e15 50%, #3b2a20 100%);
+        background: linear-gradient(145deg, #1d3557 0%, #1d3557 50%, #1d3557 100%);
         position: relative;
         overflow: hidden;
         font-family: 'Poppins', 'Segoe UI', sans-serif;
@@ -218,7 +218,7 @@
     .cup-handle {
         width: 25px;
         height: 40px;
-        border: 8px solid #6F4E37;
+        border: 8px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
         position: absolute;
@@ -253,7 +253,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.4;
         animation: float-bean 15s infinite linear;
@@ -319,7 +319,7 @@
 
     .main-icon {
         font-size: 4rem;
-        color: #8B4513;
+        color: #457b9d;
         animation: float 3s ease-in-out infinite;
     }
 
@@ -464,17 +464,17 @@
         border-radius: 20px;
         padding: 25px;
         margin-bottom: 30px;
-        border: 1px solid #E8D5C0;
+        border: 1px solid #a8dadc;
     }
 
     .action-title {
-        color: #5D4037;
+        color: #457b9d;
         margin-bottom: 20px;
         font-weight: 600;
     }
 
     .btn-reset-link {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 18px 25px;
         border-radius: 15px;
@@ -520,15 +520,15 @@
         border-radius: 20px;
         overflow: hidden;
         margin-bottom: 30px;
-        border: 1px solid #E8D5C0;
+        border: 1px solid #a8dadc;
         box-shadow: 0 10px 30px rgba(0,0,0,0.1);
     }
 
     .link-card-header {
         background: linear-gradient(145deg, #f8f9fa, #e9ecef);
         padding: 15px 20px;
-        border-bottom: 2px solid #E8D5C0;
-        color: #5D4037;
+        border-bottom: 2px solid #a8dadc;
+        color: #457b9d;
         font-weight: 600;
     }
 
@@ -545,22 +545,22 @@
     .form-control-modern {
         flex: 1;
         padding: 15px 20px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 0.95rem;
         background: white;
-        color: #3E2723;
+        color: #1d3557;
         transition: all 0.3s ease;
     }
 
     .form-control-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1);
     }
 
     .btn-copy {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         padding: 15px 25px;
@@ -590,7 +590,7 @@
     }
 
     .expiry-info i {
-        color: #8B4513;
+        color: #457b9d;
         animation: pulse 2s infinite;
     }
 
@@ -673,7 +673,7 @@
     }
 
     .btn-primary-modern {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 15px 25px;
         border-radius: 15px;
@@ -760,7 +760,7 @@ function copyToClipboard(button) {
             
             setTimeout(() => {
                 button.innerHTML = originalHTML;
-                button.style.background = 'linear-gradient(135deg, #8B4513 0%, #A0522D 100%)';
+                button.style.background = 'linear-gradient(135deg, #457b9d 0%, #457b9d 100%)';
             }, 2000);
         })
         .catch(err => {

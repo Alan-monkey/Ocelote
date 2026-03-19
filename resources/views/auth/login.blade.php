@@ -1,4 +1,4 @@
-@extends ('layouts.app2')
+﻿@extends ('layouts.app2')
 @section('content')
 <div class="login-container">
     <!-- Elementos decorativos de café - TAZAS BLANCAS -->
@@ -144,7 +144,7 @@
 <style>
     .login-container {
         min-height: 100vh;
-        background: linear-gradient(145deg, #1a0f0a 0%, #2d1e15 50%, #3b2a20 100%);
+        background: linear-gradient(145deg, #1d3557 0%, #1d3557 50%, #1d3557 100%);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -213,7 +213,7 @@
     .cup-top {
         width: 80px;
         height: 20px;
-        background: #6F4E37;
+        background: #457b9d;
         border-radius: 50%;
         position: relative;
         z-index: 2;
@@ -223,7 +223,7 @@
     .cup-body {
         width: 70px;
         height: 60px;
-        background: linear-gradient(135deg, #6F4E37 0%, #8B5A2B 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #8B5A2B 100%);
         border-radius: 0 0 35px 35px;
         position: relative;
         top: -10px;
@@ -233,7 +233,7 @@
     .cup-handle {
         width: 25px;
         height: 40px;
-        border: 8px solid #6F4E37;
+        border: 8px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
         position: absolute;
@@ -298,7 +298,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.4;
         animation: float-bean 15s infinite linear;
@@ -451,7 +451,7 @@
 
     .logo i {
         font-size: 3.5rem;
-        color: #8B4513;
+        color: #457b9d;
         animation: rotate-slow 10s infinite linear;
     }
 
@@ -477,12 +477,12 @@
     .logo h1 {
         font-size: 2.5rem;
         font-weight: 700;
-        color: #3E2723;
+        color: #1d3557;
         margin: 10px 0 5px;
     }
 
     .highlight {
-        color: #8B4513;
+        color: #457b9d;
         position: relative;
         display: inline-block;
     }
@@ -494,7 +494,7 @@
         left: 0;
         width: 100%;
         height: 2px;
-        background: linear-gradient(90deg, transparent, #8B4513, transparent);
+        background: linear-gradient(90deg, transparent, #457b9d, transparent);
         animation: underline-pulse 2s infinite;
     }
 
@@ -504,7 +504,7 @@
     }
 
     .welcome-text {
-        color: #6D4C41;
+        color: #457b9d;
         font-size: 1.1rem;
         margin: 10px 0 5px;
         opacity: 0.8;
@@ -550,7 +550,7 @@
     .input-icon {
         position: absolute;
         left: 18px;
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.2rem;
         z-index: 2;
         transition: all 0.3s ease;
@@ -559,19 +559,19 @@
     .form-input {
         width: 100%;
         padding: 18px 18px 18px 50px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1rem;
         background: white;
         transition: all 0.3s ease;
-        color: #3E2723;
+        color: #1d3557;
         position: relative;
         z-index: 1;
     }
 
     .form-input:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         transform: translateY(-2px);
     }
 
@@ -581,7 +581,7 @@
         left: 50%;
         width: 0;
         height: 2px;
-        background: linear-gradient(90deg, #8B4513, #C97C5D);
+        background: linear-gradient(90deg, #457b9d, #a8dadc);
         transition: all 0.3s ease;
         transform: translateX(-50%);
         border-radius: 2px;
@@ -592,7 +592,7 @@
     }
 
     .form-input::placeholder {
-        color: #B2967D;
+        color: #a8dadc;
         transition: all 0.3s ease;
     }
 
@@ -615,7 +615,7 @@
         display: flex;
         align-items: center;
         gap: 8px;
-        color: #5D4037;
+        color: #457b9d;
         cursor: pointer;
         position: relative;
         padding-left: 28px;
@@ -635,18 +635,18 @@
         height: 18px;
         width: 18px;
         background-color: white;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 4px;
         transition: all 0.3s ease;
     }
 
     .remember-checkbox:hover input ~ .checkmark {
-        border-color: #8B4513;
+        border-color: #457b9d;
     }
 
     .remember-checkbox input:checked ~ .checkmark {
-        background-color: #8B4513;
-        border-color: #8B4513;
+        background-color: #457b9d;
+        border-color: #457b9d;
     }
 
     .checkmark:after {
@@ -670,7 +670,7 @@
     }
 
     .forgot-link {
-        color: #8B4513;
+        color: #457b9d;
         text-decoration: none;
         font-size: 0.9rem;
         transition: all 0.3s ease;
@@ -680,7 +680,7 @@
     }
 
     .forgot-link:hover {
-        color: #5D4037;
+        color: #457b9d;
         transform: translateX(5px);
     }
 
@@ -688,7 +688,7 @@
     .login-btn {
         width: 100%;
         padding: 18px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         border-radius: 15px;
@@ -802,21 +802,21 @@
     .login-footer {
         text-align: center;
         padding-top: 25px;
-        border-top: 2px solid #E8D5C0;
+        border-top: 2px solid #a8dadc;
         display: flex;
         flex-direction: column;
         gap: 10px;
     }
 
     .login-footer p {
-        color: #6D4C41;
+        color: #457b9d;
         margin: 0;
         font-size: 0.95rem;
     }
 
     .footer-link {
         color: white;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         text-decoration: none;
         font-weight: 600;
         padding: 12px 25px;

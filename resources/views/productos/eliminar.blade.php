@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="producto-delete-container">
@@ -246,7 +246,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .producto-delete-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Poppins', 'Segoe UI', sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -286,7 +286,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     /* Header de la tarjeta */
     .producto-card-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -362,7 +362,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .producto-card-footer {
         padding: 15px;
         text-align: center;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
     }
 
     .coffee-beans-footer {
@@ -374,7 +374,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .coffee-beans-footer span {
         width: 12px;
         height: 18px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         transform: rotate(45deg);
         animation: bounce-footer 2s infinite;
@@ -398,7 +398,7 @@ document.addEventListener('DOMContentLoaded', function() {
         left: 15px;
         top: 50%;
         transform: translateY(-50%);
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.1rem;
         z-index: 1;
     }
@@ -406,7 +406,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .search-bar-modern input {
         padding-left: 45px;
         background: white;
-        border: 2px solid #e8d5c0;
+        border: 2px solid #a8dadc;
         border-radius: 50px;
         height: 50px;
         width: 100%;
@@ -416,7 +416,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     .search-bar-modern input:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
     }
 
@@ -432,17 +432,17 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     .productos-list::-webkit-scrollbar-track {
-        background: #f0e4d5;
+        background: #f1faee;
         border-radius: 10px;
     }
 
     .productos-list::-webkit-scrollbar-thumb {
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 10px;
     }
 
     .productos-list::-webkit-scrollbar-thumb:hover {
-        background: #A0522D;
+        background: #457b9d;
     }
 
     .producto-item {
@@ -477,7 +477,7 @@ document.addEventListener('DOMContentLoaded', function() {
         height: 70px;
         border-radius: 15px;
         overflow: hidden;
-        background: linear-gradient(145deg, #e8d5c0, #d4b99c);
+        background: linear-gradient(145deg, #a8dadc, #a8dadc);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -496,7 +496,7 @@ document.addEventListener('DOMContentLoaded', function() {
         align-items: center;
         justify-content: center;
         font-size: 2rem;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .producto-detalles {
@@ -505,7 +505,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     .producto-nombre {
         margin: 0 0 5px 0;
-        color: #3E2723;
+        color: #1d3557;
         font-weight: 600;
         font-size: 1.2rem;
     }
@@ -519,7 +519,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     .producto-precio {
         display: inline-block;
-        background: linear-gradient(145deg, #8B4513, #A0522D);
+        background: linear-gradient(145deg, #457b9d, #457b9d);
         color: white;
         padding: 5px 15px;
         border-radius: 50px;
@@ -567,14 +567,14 @@ document.addEventListener('DOMContentLoaded', function() {
     .empty-state-icon {
         width: 120px;
         height: 120px;
-        background: linear-gradient(145deg, #e8d5c0, #d4b99c);
+        background: linear-gradient(145deg, #a8dadc, #a8dadc);
         border-radius: 60px;
         display: flex;
         align-items: center;
         justify-content: center;
         margin: 0 auto 25px;
         font-size: 3.5rem;
-        color: #8B4513;
+        color: #457b9d;
         animation: pulse 2s infinite;
     }
 
@@ -584,7 +584,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     .empty-state h3 {
-        color: #3E2723;
+        color: #1d3557;
         font-size: 1.8rem;
         margin-bottom: 10px;
     }
@@ -599,7 +599,7 @@ document.addEventListener('DOMContentLoaded', function() {
         display: inline-flex;
         align-items: center;
         gap: 10px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 15px 30px;
         border-radius: 50px;
@@ -685,16 +685,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
     .modal-body p {
         margin: 0 0 15px;
-        color: #5D4037;
+        color: #457b9d;
         font-size: 1.1rem;
     }
 
     .product-name {
-        background: #f0e4d5;
+        background: #f1faee;
         padding: 15px;
         border-radius: 15px;
         font-weight: 600;
-        color: #8B4513 !important;
+        color: #457b9d !important;
         font-size: 1.2rem !important;
         margin: 0 !important;
     }
@@ -704,7 +704,7 @@ document.addEventListener('DOMContentLoaded', function() {
         display: flex;
         gap: 15px;
         justify-content: center;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
     }
 
     .btn-cancel {
@@ -793,13 +793,13 @@ document.addEventListener('DOMContentLoaded', function() {
     .productos-footer {
         margin-top: 25px;
         padding-top: 20px;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
         display: flex;
         justify-content: flex-end;
     }
 
     .productos-count {
-        background: linear-gradient(145deg, #8B4513, #A0522D);
+        background: linear-gradient(145deg, #457b9d, #457b9d);
         color: white;
         padding: 10px 25px;
         border-radius: 50px;

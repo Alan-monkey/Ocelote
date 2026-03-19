@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="pago-exitoso-container">
@@ -170,7 +170,7 @@ window.onload = function() {
     .pago-exitoso-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Poppins', 'Segoe UI', sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -268,7 +268,7 @@ window.onload = function() {
         position: absolute;
         width: 15px;
         height: 7px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 20s infinite linear;
@@ -408,7 +408,7 @@ window.onload = function() {
     .exito-card-footer {
         padding: 20px 30px;
         background: #f8f9fa;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
     }
 
     .contacto-info {
@@ -423,11 +423,11 @@ window.onload = function() {
         display: flex;
         align-items: center;
         gap: 8px;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .contacto-item i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .coffee-beans-footer {
@@ -497,14 +497,14 @@ window.onload = function() {
 
     /* Detalles del pago */
     .detalles-pago {
-        background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
+        background: linear-gradient(145deg, #f1faee, #f1faee);
         border-radius: 20px;
         padding: 25px;
         margin-bottom: 25px;
     }
 
     .detalles-pago h5 {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 700;
         margin-bottom: 20px;
         display: flex;
@@ -513,7 +513,7 @@ window.onload = function() {
     }
 
     .detalles-pago h5 i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .detalle-item {
@@ -521,7 +521,7 @@ window.onload = function() {
         justify-content: space-between;
         align-items: center;
         padding: 12px 0;
-        border-bottom: 1px solid #e8d5c0;
+        border-bottom: 1px solid #a8dadc;
     }
 
     .detalle-item:last-child {
@@ -529,7 +529,7 @@ window.onload = function() {
     }
 
     .detalle-label {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 500;
     }
 
@@ -616,7 +616,7 @@ window.onload = function() {
     }
 
     .btn-seguir-comprando {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
     }
 
@@ -666,7 +666,7 @@ window.onload = function() {
 
     .fecha-info i {
         margin-right: 5px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     /* Responsive */

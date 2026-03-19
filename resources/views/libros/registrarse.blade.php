@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="coffee-register-container">
@@ -281,7 +281,7 @@
 <style>
     .coffee-register-container {
         min-height: 100vh;
-        background: linear-gradient(135deg, #f8f4f0 0%, #f5f1e8 50%, #f0e6d6 100%);
+        background: linear-gradient(135deg, #f1faee 0%, #f5f1e8 50%, #f0e6d6 100%);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -305,7 +305,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 15s infinite linear;
@@ -382,7 +382,7 @@
     .register-icon {
         width: 80px;
         height: 80px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border-radius: 50%;
         display: flex;
         align-items: center;
@@ -397,7 +397,7 @@
     }
 
     .register-header h1 {
-        color: #5D4037;
+        color: #457b9d;
         font-size: 2rem;
         font-weight: 700;
         margin-bottom: 0.5rem;
@@ -428,7 +428,7 @@
         left: 15px;
         top: 50%;
         transform: translateY(-50%);
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.1rem;
         z-index: 2;
         transition: all 0.3s ease;
@@ -442,7 +442,7 @@
         font-size: 1rem;
         background: white;
         transition: all 0.3s ease;
-        color: #5D4037;
+        color: #457b9d;
         font-family: inherit;
     }
 
@@ -453,7 +453,7 @@
 
     .form-control:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.1);
         transform: translateY(-2px);
     }
@@ -467,7 +467,7 @@
         font-size: 0.8rem;
         background: white;
         padding: 0 8px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .input-label,
@@ -491,7 +491,7 @@
         transform: translateY(-50%);
         background: none;
         border: none;
-        color: #8B4513;
+        color: #457b9d;
         cursor: pointer;
         padding: 5px;
         border-radius: 4px;
@@ -583,22 +583,22 @@
     }
 
     .role-option:hover {
-        border-color: #8B4513;
+        border-color: #457b9d;
         transform: translateY(-2px);
     }
 
     .role-option.active {
-        border-color: #8B4513;
+        border-color: #457b9d;
         background: #FFF8E1;
     }
 
     .role-option i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.2rem;
     }
 
     .role-option strong {
-        color: #5D4037;
+        color: #457b9d;
         font-size: 0.9rem;
     }
 
@@ -611,7 +611,7 @@
     .register-btn {
         width: 100%;
         padding: 15px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         border-radius: 12px;
@@ -630,7 +630,7 @@
     .register-btn:hover {
         transform: translateY(-3px);
         box-shadow: 0 8px 25px rgba(139, 69, 19, 0.4);
-        background: linear-gradient(135deg, #A0522D 0%, #8B4513 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
     }
 
     /* Información adicional */
@@ -653,14 +653,14 @@
     }
 
     .info-item i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.2rem;
         margin-top: 2px;
         flex-shrink: 0;
     }
 
     .info-item h4 {
-        color: #5D4037;
+        color: #457b9d;
         margin: 0 0 4px 0;
         font-size: 0.95rem;
     }
@@ -680,7 +680,7 @@
     }
 
     .nav-link {
-        color: #8B4513;
+        color: #457b9d;
         text-decoration: none;
         font-weight: 500;
         display: inline-flex;
@@ -692,7 +692,7 @@
     }
 
     .nav-link:hover {
-        color: #5D4037;
+        color: #457b9d;
         background: #F5F5F5;
         transform: translateY(-2px);
     }
@@ -716,7 +716,7 @@
     .info-icon {
         width: 80px;
         height: 80px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border-radius: 50%;
         display: flex;
         align-items: center;
@@ -730,7 +730,7 @@
     }
 
     .info-content h2 {
-        color: #5D4037;
+        color: #457b9d;
         margin-bottom: 0.5rem;
         font-size: 1.8rem;
     }
@@ -763,14 +763,14 @@
     }
 
     .feature i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.2rem;
         margin-top: 2px;
         flex-shrink: 0;
     }
 
     .feature h4 {
-        color: #5D4037;
+        color: #457b9d;
         margin: 0 0 4px 0;
         font-size: 0.95rem;
     }
@@ -783,7 +783,7 @@
     }
 
     .user-types h4 {
-        color: #5D4037;
+        color: #457b9d;
         margin-bottom: 1rem;
         text-align: center;
     }
@@ -823,7 +823,7 @@
 
     .type-card h5 {
         margin: 0 0 8px 0;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .type-card ul {

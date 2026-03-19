@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="ticket-container">
@@ -81,7 +81,7 @@
 <style>
 .ticket-container {
     min-height: 100vh;
-    background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+    background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
     padding: 20px 0;
     font-family: 'Poppins', sans-serif;
 }
@@ -106,7 +106,7 @@
 }
 
 .ticket-header {
-    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
     color: white;
     padding: 30px;
     text-align: center;
@@ -145,7 +145,7 @@
 }
 
 .ticket-info {
-    background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
+    background: linear-gradient(145deg, #f1faee, #f1faee);
     border-radius: 15px;
     padding: 20px;
     margin-bottom: 25px;
@@ -155,7 +155,7 @@
     display: flex;
     justify-content: space-between;
     padding: 8px 0;
-    border-bottom: 1px dashed #e8d5c0;
+    border-bottom: 1px dashed #a8dadc;
 }
 
 .info-row:last-child {
@@ -163,7 +163,7 @@
 }
 
 .mesa-destacada {
-    background: #8B4513;
+    background: #457b9d;
     color: white;
     padding: 5px 15px;
     border-radius: 25px;
@@ -175,11 +175,11 @@
 }
 
 .ticket-productos h5 {
-    color: #5D4037;
+    color: #457b9d;
     font-weight: 700;
     margin-bottom: 15px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #8B4513;
+    border-bottom: 2px solid #457b9d;
 }
 
 .producto-row {
@@ -187,7 +187,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 10px 0;
-    border-bottom: 1px solid #e8d5c0;
+    border-bottom: 1px solid #a8dadc;
 }
 
 .producto-detalle {
@@ -198,13 +198,13 @@
 
 .producto-nombre {
     font-weight: 600;
-    color: #5D4037;
+    color: #457b9d;
 }
 
 .producto-cantidad {
-    color: #8B4513;
+    color: #457b9d;
     font-size: 0.9rem;
-    background: #f8f4f0;
+    background: #f1faee;
     padding: 2px 8px;
     border-radius: 20px;
 }
@@ -215,7 +215,7 @@
 }
 
 .ticket-totales {
-    background: #f8f4f0;
+    background: #f1faee;
     border-radius: 15px;
     padding: 20px;
     margin-bottom: 25px;
@@ -229,7 +229,7 @@
 }
 
 .total-row.cambio {
-    border-top: 2px solid #8B4513;
+    border-top: 2px solid #457b9d;
     margin-top: 8px;
     padding-top: 15px;
     color: #ffc107;
@@ -280,7 +280,7 @@
 }
 
 .btn-imprimir {
-    background: linear-gradient(135deg, #8B4513, #A0522D);
+    background: linear-gradient(135deg, #457b9d, #457b9d);
     color: white;
     border: none;
     cursor: pointer;

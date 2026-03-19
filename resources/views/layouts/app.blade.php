@@ -2,29 +2,37 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Café Sofft - Sistema de Gestión</title>
+    <meta name="viewport" content="width=device-width, initial-scale
+   
+    <title>AquaPura - Sistema de Gestión</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --cafe-oscuro: #8B4513;
-            --cafe-medio: #A0522D;
-            --cafe-claro: #D2691E;
-            --beige: #F5F5DC;
-            --crema: #FFF8DC;
-            --marron: #5D4037;
-            --dorado: #D4AF37;
-            --gris-claro: #f8f9fa;
+            --cafe-oscuro: #457b9d;
+            --cafe-medio: #457b9d;
+            --cafe-claro: #a8dadc;
+            --beige: #f1faee;
+            --crema: #a8dadc;
+            --marron: #1d3557;
+            --dorado: #e63946;
+            --gris-claro: #f1faee;
             --sombra-suave: 0 8px 30px rgba(0,0,0,0.12);
+            /* Variables del layout */
+            --azul_1: #457b9d;
+            --azul_2: #1d3557;
+            --azul_3: #a8dadc;
+            --azul_fuerte: #1d3557;
+            --rojo: #e63946;
+            --blanco: #f1faee;
         }
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
-            background: linear-gradient(135deg, var(--beige) 0%, var(--crema) 100%);
-            color: var(--marron);
+            background: linear-gradient(135deg, var(--blanco) 0%, #d8f3f5 100%);
+            color: var(--azul_fuerte);
             min-height: 100vh;
             overflow-x: hidden;
         }
@@ -38,7 +46,7 @@
         /* ===== SIDEBAR IZQUIERDO ===== */
         .sidebar-left {
             width: 280px;
-            background: linear-gradient(145deg, var(--cafe-oscuro) 0%, var(--cafe-medio) 100%);
+            background: linear-gradient(145deg, var(--azul_1) 0%, var(--azul_2) 100%);
             box-shadow: 5px 0 30px rgba(0,0,0,0.2);
             position: fixed;
             left: 0;
@@ -73,7 +81,7 @@
 
         .brand-icon {
             font-size: 2.5rem;
-            color: var(--dorado);
+            color: var(--azul_3);
             animation: rotate-slow 10s infinite linear;
             min-width: 50px;
             text-align: center;
@@ -98,7 +106,7 @@
 
         .brand-sub-sidebar {
             font-size: 0.75rem;
-            color: var(--dorado);
+            color: var(--blanco);
             opacity: 0.9;
         }
 
@@ -121,12 +129,12 @@
         .user-avatar-sidebar {
             width: 50px;
             height: 50px;
-            background: linear-gradient(135deg, var(--dorado), #F4C542);
+            background: linear-gradient(135deg, var(--rojo), #F4C542);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: var(--cafe-oscuro);
+            color: var(--azul_1);
             font-weight: 700;
             font-size: 1.3rem;
             box-shadow: 0 4px 10px rgba(0,0,0,0.2);
@@ -158,7 +166,7 @@
         }
 
         .user-role-sidebar i {
-            color: var(--dorado);
+            color: var(--rojo);
         }
 
         /* Menú de navegación */
@@ -187,8 +195,8 @@
         }
 
         .menu-item.active {
-            background: linear-gradient(135deg, var(--dorado), #F4C542);
-            color: var(--cafe-oscuro);
+            background: linear-gradient(135deg, var(--rojo));
+            color: var(--blanco);
             font-weight: 600;
         }
 
@@ -208,7 +216,7 @@
 
         /* Badge para notificaciones en el menú */
         .badge-menu {
-            background: #dc3545;
+            background: var(--rojo);
             color: white;
             border-radius: 50%;
             padding: 2px 6px;
@@ -240,7 +248,7 @@
         .logout-btn-sidebar {
             width: 100%;
             padding: 12px;
-            background: rgba(220,53,69,0.2);
+            background: rgba(69,123,157,0.2);
             border: 1px solid rgba(255,255,255,0.1);
             color: white;
             border-radius: 12px;
@@ -254,9 +262,9 @@
         }
 
         .logout-btn-sidebar:hover {
-            background: #dc3545;
+            background: var(--rojo);
             transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(220,53,69,0.3);
+            box-shadow: 0 5px 15px rgba(69,123,157,0.3);
         }
 
         .sidebar-left.collapsed .logout-btn-sidebar span {
@@ -278,14 +286,14 @@
             justify-content: center;
             cursor: pointer;
             box-shadow: 0 2px 10px rgba(0,0,0,0.2);
-            border: 2px solid var(--cafe-oscuro);
-            color: var(--cafe-oscuro);
+            border: 2px solid var(--azul_1);
+            color: var(--azul_1);
             z-index: 1001;
             transition: all 0.3s ease;
         }
 
         .sidebar-toggle:hover {
-            background: var(--cafe-oscuro);
+            background: var(--azul_1);
             color: white;
             transform: translateY(-50%) scale(1.1);
         }
@@ -304,7 +312,7 @@
         }
 
         /* Elementos decorativos de café */
-        .coffee-elements {
+        .water-elements {
             position: fixed;
             top: 0;
             left: 0;
@@ -314,11 +322,11 @@
             z-index: -1;
         }
 
-        .coffee-bean {
+        .water-bean {
             position: absolute;
             width: 20px;
             height: 10px;
-            background: var(--cafe-oscuro);
+            background: var(--azul_1);
             border-radius: 50%;
             opacity: 0.1;
             animation: float 15s infinite linear;
@@ -395,7 +403,7 @@
                 right: 20px;
                 width: 50px;
                 height: 50px;
-                background: var(--cafe-oscuro);
+                background: var(--azul_1);
                 color: white;
                 border-radius: 50%;
                 display: flex;
@@ -405,7 +413,7 @@
                 box-shadow: 0 4px 10px rgba(0,0,0,0.2);
                 z-index: 1002;
                 cursor: pointer;
-                border: 2px solid var(--dorado);
+                border: 2px solid var(--rojo);
             }
         }
 
@@ -442,7 +450,7 @@
                 max-width: 45%;
                 height: auto;
                 border-radius: 15px;
-                box-shadow: 0 10px 30px rgba(139, 69, 19, 0.2);
+                box-shadow: 0 10px 30px rgba(69, 123, 157, 0.2);
             }
         }
 
@@ -452,7 +460,7 @@
         }
 
         .inicio h1 {
-            color: var(--cafe-oscuro);
+            color: var(--azul_1);
             font-size: 2.5rem;
             font-weight: 700;
             margin-bottom: 1.5rem;
@@ -461,44 +469,44 @@
         .inicio p {
             font-size: 1.1rem;
             line-height: 1.7;
-            color: var(--marron);
+            color: var(--azul_fuerte);
             margin-bottom: 2rem;
         }
 
         .inicio button {
             padding: 12px 30px;
-            background: linear-gradient(135deg, var(--cafe-oscuro) 0%, var(--cafe-medio) 100%);
+            background: linear-gradient(135deg, var(--azul_1) 0%, var(--rojo) 100%);
             color: white;
             border: none;
             border-radius: 25px;
             cursor: pointer;
             font-weight: 600;
             transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+            box-shadow: 0 4px 15px rgba(69, 123, 157, 0.3);
         }
 
         .inicio button:hover {
             transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(139, 69, 19, 0.4);
+            box-shadow: 0 6px 20px rgba(69, 123, 157, 0.4);
         }
 
         .services {
             padding: 4rem 1rem;
             text-align: center;
-            background: rgba(139, 69, 19, 0.05);
+            background: rgba(69, 123, 157, 0.05);
             border-radius: 15px;
             margin: 2rem 0;
         }
 
         .services h2 {
-            color: var(--cafe-oscuro);
+            color: var(--azul_1);
             margin-bottom: 1.5rem;
             font-weight: 700;
             font-size: 2.2rem;
         }
 
         .services p {
-            color: var(--marron);
+            color: var(--azul_fuerte);
             margin-bottom: 3rem;
             font-size: 1.1rem;
             max-width: 800px;
@@ -534,24 +542,24 @@
         .gallery-description {
             margin-top: 15px;
             font-size: 1rem;
-            color: var(--marron);
+            color: var(--azul_fuerte);
             font-weight: 500;
         }
 
         .additional-info {
             padding: 4rem 2rem;
-            background: linear-gradient(135deg, var(--cafe-claro) 0%, var(--cafe-medio) 100%);
+            background: linear-gradient(135deg, var(--azul_3) 0%, var(--azul_1) 100%);
             border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(139, 69, 19, 0.2);
+            box-shadow: 0 10px 30px rgba(69, 123, 157, 0.2);
             margin: 2rem 0;
             position: relative;
             overflow: hidden;
         }
 
         .list .list-group-item {
-            color: var(--beige);
-            background-color: rgba(93, 64, 55, 0.7);
-            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: var(--blanco);
+            background-color: rgba(69, 123, 157, 0.7);
+            border: 1px solid rgba(69, 123, 157, 0.3);
             border-radius: 8px;
             margin-bottom: 10px;
             font-weight: 500;
@@ -559,23 +567,21 @@
         }
 
         .list .list-group-item:hover {
-            background-color: rgba(93, 64, 55, 0.9);
+            background-color: rgba(69, 123, 157, 0.9);
             transform: translateX(5px);
         }
 
         .footer {
-            background: linear-gradient(135deg, var(--cafe-oscuro) 0%, var(--marron) 100%);
-            color: var(--beige);
+            background: linear-gradient(135deg, var(--azul_1) 0%, var(--azul_fuerte) 100%);
+            color: var(--blanco);
             padding: 2rem 1rem;
             text-align: center;
-            margin-left: 280px;
-            width: calc(100% - 280px);
-            transition: margin-left 0.3s ease, width 0.3s ease;
+            width: 100%;
+            transition: none;
         }
 
         .footer.expanded {
-            margin-left: 80px;
-            width: calc(100% - 80px);
+            width: 100%;
         }
 
         .map-container {
@@ -591,29 +597,29 @@
 .mobile-menu-toggle {
     display: none !important;
     position: fixed;
-    bottom: 30px; /* Aumentado de 20px a 30px */
+    bottom: 30px;
     left: 65%;
     transform: translateX(-50%);
-    width: 45px; /* Ligeramente más grande */
+    width: 45px;
     height: 45px;
-    background: linear-gradient(135deg, var(--cafe-oscuro), var(--cafe-medio));
+    background: linear-gradient(135deg, var(--azul_1), var(--rojo));
     color: white;
     border-radius: 50%;
     align-items: center;
     justify-content: center;
-    font-size: 2rem; /* Ícono más grande */
-    box-shadow: 0 6px 25px rgba(139, 69, 19, 0.5);
+    font-size: 2rem;
+    box-shadow: 0 6px 25px rgba(69, 123, 157, 0.5);
     z-index: 1002;
     cursor: pointer;
-    border: 3px solid var(--dorado);
+    border: 3px solid var(--rojo);
     transition: all 0.3s ease;
     animation: pulse-mobile 2s infinite;
-    top: 15px; /* Asegura que el botón esté en la parte inferior */
+    top: 15px;
 }
 
 .mobile-menu-toggle:hover {
     transform: translateX(-50%) scale(1.1) rotate(90deg);
-    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.6);
+    box-shadow: 0 8px 30px rgba(69, 123, 157, 0.6);
 }
 
 @keyframes pulse-mobile {
@@ -695,7 +701,7 @@
 
 /* Animación para el botón cuando el menú está abierto */
 .mobile-menu-toggle.open {
-    background: linear-gradient(135deg, #dc3545, #c82333);
+    background: linear-gradient(135deg, var(--rojo), #c1121f);
     transform: translateX(-50%) rotate(90deg);
     border-color: white;
     animation: none;
@@ -707,13 +713,13 @@
     <i class="fas fa-bars"></i>
 </div>
 
-    <!-- Elementos decorativos de café -->
-    <div class="coffee-elements">
-        <div class="coffee-bean bean-1"></div>
-        <div class="coffee-bean bean-2"></div>
-        <div class="coffee-bean bean-3"></div>
-        <div class="coffee-bean bean-4"></div>
-        <div class="coffee-bean bean-5"></div>
+    <!-- Elementos decorativos de agua -->
+    <div class="water-elements">
+        <div class="water-bean bean-1"></div>
+        <div class="water-bean bean-2"></div>
+        <div class="water-bean bean-3"></div>
+        <div class="water-bean bean-4"></div>
+        <div class="water-bean bean-5"></div>
     </div>
 
     @php
@@ -730,7 +736,7 @@
             }
         }
         if (empty($iniciales)) $iniciales = 'U';
-        $rol = ($usuario && $usuario->user_tipo == '0') ? 'Empleado' : 'Cliente';
+        $rol = ($usuario && $usuario->user_tipo == '0') ? 'Administrador' : 'Repartidor';
         
         // Contar productos con bajo stock para el badge
         $bajo_stock_count = 0;
@@ -755,10 +761,10 @@
             <div class="sidebar-brand">
                 <a href="#" class="brand-link">
                     <div class="brand-icon">
-                        <i class="fas fa-coffee"></i>
+                        <i class="fas fa-tint"></i>
                     </div>
                     <div class="brand-text-sidebar">
-                        <span class="brand-name-sidebar">Café Sofft</span>
+                        <span class="brand-name-sidebar">AquaPura</span>
                         <span class="brand-sub-sidebar">Sistema de Gestión</span>
                     </div>
                 </a>
@@ -782,7 +788,7 @@
             <!-- Menú de navegación -->
             <div class="sidebar-menu">
                 @if ($usuario && $usuario->user_tipo == '0')
-                    <!-- Menú Empleado -->
+                    <!-- Menú Administrador -->
                     <a href="{{ URL('/libros/inicio') }}" class="menu-item {{ request()->is('libros/inicio') ? 'active' : '' }}">
                         <i class="fas fa-home"></i>
                         <span class="menu-text">Inicio</span>
@@ -791,12 +797,16 @@
                         <i class="fas fa-plus-circle"></i>
                         <span class="menu-text">Crear Producto</span>
                     </a>
+                    <a href="{{ route('ventas.index') }}" class="menu-item {{ request()->is('ventas') ? 'active' : '' }}">
+    <i class="fas fa-receipt"></i>
+    <span class="menu-text">Ver Ventas</span>
+</a>
                     <a href="/productos/leer" class="menu-item {{ request()->is('productos/leer') ? 'active' : '' }}">
                         <i class="fas fa-list"></i>
                         <span class="menu-text">Ver Productos</span>
                     </a>
                     
-                    <!-- ===== NUEVA OPCIÓN DE INVENTARIO PARA EMPLEADOS ===== -->
+                    <!-- ===== NUEVA OPCIÓN DE INVENTARIO PARA ADMINISTRADORES ===== -->
                     <a href="/inventario" class="menu-item {{ request()->is('inventario') ? 'active' : '' }}">
                         <i class="fas fa-warehouse"></i>
                         <span class="menu-text">Inventario</span>
@@ -817,9 +827,17 @@
                         <i class="fas fa-shopping-cart"></i>
                         <span class="menu-text">Carrito de Compras</span>
                     </a>
-                    <a href="{{ URL('/backups') }}" class="menu-item {{ request()->is('backups') ? 'active' : '' }}">
-                        <i class="fas fa-database"></i>
-                        <span class="menu-text">Respaldos</span>
+                    <a href="{{ URL('/cargas') }}" class="menu-item {{ request()->is('backups') ? 'active' : '' }}">
+                        <i class="fas fa-truck-loading"></i>
+                        <span class="menu-text">Cargas</span>
+                    </a>
+                    <a href="{{ route('insumos.leer') }}" class="menu-item {{ request()->is('insumos/leer') ? 'active' : '' }}">
+                        <i class="fas fa-boxes"></i>
+                        <span class="menu-text">Ver Insumos</span>
+                    </a>
+                    <a href="{{ route('insumos.crear') }}" class="menu-item {{ request()->is('insumos/crear') ? 'active' : '' }}">
+                        <i class="fas fa-plus-square"></i>
+                        <span class="menu-text">Crear Insumo</span>
                     </a>
                 @elseif($usuario)
                     <!-- Menú Cliente -->
@@ -873,58 +891,7 @@
                 <i class="fas fa-bars"></i>
             </div>
 
-            <div class="container">
-                @yield('content')
-                
-                <!-- Sección de bienvenida -->
-                <section class="inicio">
-                    <div class="content">
-                        <div class="text">
-                            <h1>Bienvenido a Café Sofft</h1>
-                            <p>Disfruta de la mejor experiencia en gestión de cafetería con nuestro sistema integral. Desde el control de inventario hasta la gestión de pedidos, tenemos todo lo que necesitas para hacer crecer tu negocio.</p>
-                            <button>Descubre Más</button>
-                        </div>
-                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Café Sofft">
-                    </div>
-                </section>
-
-                <!-- Sección de servicios -->
-                <section class="services">
-                    <h2>Nuestros Servicios</h2>
-                    <p>Ofrecemos una amplia gama de servicios para gestionar eficientemente tu cafetería y brindar la mejor experiencia a tus clientes.</p>
-                    <div class="grid">
-                        <div class="gallery-item">
-                            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Gestión de Inventario">
-                            <p class="gallery-description">Gestión de Inventario</p>
-                        </div>
-                        <div class="gallery-item">
-                            <img src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Control de Pedidos">
-                            <p class="gallery-description">Control de Pedidos</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Información adicional -->
-                <section class="additional-info">
-                    <h2>Características del Sistema</h2>
-                    <div class="list">
-                        <div class="list-group">
-                            <div class="list-group-item">
-                                <i class="fas fa-check-circle me-2"></i> Gestión completa de productos
-                            </div>
-                            <div class="list-group-item">
-                                <i class="fas fa-check-circle me-2"></i> Control de inventario en tiempo real
-                            </div>
-                            <div class="list-group-item">
-                                <i class="fas fa-check-circle me-2"></i> Sistema de pedidos eficiente
-                            </div>
-                            <div class="list-group-item">
-                                <i class="fas fa-check-circle me-2"></i> Reportes y análisis detallados
-                            </div>
-                        </div>
-                    </div>
-                </section>
-            </div>
+            @yield('content')
 
             <!-- Footer -->
             <footer class="footer" id="footer">

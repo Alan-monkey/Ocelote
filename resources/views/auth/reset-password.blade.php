@@ -1,4 +1,4 @@
-@extends('layouts.app3')
+﻿@extends('layouts.app3')
 
 @section('content')
 <div class="reset-password-container">
@@ -143,7 +143,7 @@
     /* Estilos generales */
     .reset-password-container {
         min-height: 100vh;
-        background: linear-gradient(145deg, #1a0f0a 0%, #2d1e15 50%, #3b2a20 100%);
+        background: linear-gradient(145deg, #1d3557 0%, #1d3557 50%, #1d3557 100%);
         position: relative;
         overflow: hidden;
         font-family: 'Poppins', 'Segoe UI', sans-serif;
@@ -204,7 +204,7 @@
     .cup-handle {
         width: 25px;
         height: 40px;
-        border: 8px solid #6F4E37;
+        border: 8px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
         position: absolute;
@@ -239,7 +239,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.4;
         animation: float-bean 15s infinite linear;
@@ -306,7 +306,7 @@
 
     .logo-icon {
         font-size: 3.5rem;
-        color: #8B4513;
+        color: #457b9d;
         animation: rotate-slow 10s infinite linear;
     }
 
@@ -331,21 +331,21 @@
     }
 
     .reset-title {
-        color: #3E2723;
+        color: #1d3557;
         font-weight: 700;
         font-size: 2rem;
         margin-bottom: 5px;
     }
 
     .reset-subtitle {
-        color: #6D4C41;
+        color: #457b9d;
         font-size: 1rem;
         opacity: 0.8;
     }
 
     /* Labels */
     .form-label {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         margin-bottom: 8px;
         display: flex;
@@ -353,7 +353,7 @@
     }
 
     .form-label i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     /* Inputs modernos */
@@ -364,17 +364,17 @@
     .form-control-modern {
         width: 100%;
         padding: 16px 20px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1rem;
         background: white;
         transition: all 0.3s ease;
-        color: #3E2723;
+        color: #1d3557;
     }
 
     .form-control-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 5px 15px rgba(139, 69, 19, 0.1);
         transform: translateY(-2px);
     }
@@ -396,7 +396,7 @@
         left: 50%;
         width: 0;
         height: 3px;
-        background: linear-gradient(90deg, #8B4513, #C97C5D);
+        background: linear-gradient(90deg, #457b9d, #a8dadc);
         transition: all 0.3s ease;
         transform: translateX(-50%);
         border-radius: 3px;
@@ -434,11 +434,11 @@
         background: linear-gradient(145deg, #FFF9F0, #F5E6D3);
         border-radius: 15px;
         padding: 15px;
-        border: 1px solid #E8D5C0;
+        border: 1px solid #a8dadc;
     }
 
     .hint-item {
-        color: #6D4C41;
+        color: #457b9d;
         margin-bottom: 8px;
         display: flex;
         align-items: center;
@@ -448,7 +448,7 @@
 
     .hint-item i {
         font-size: 0.7rem;
-        color: #B2967D;
+        color: #a8dadc;
     }
 
     .hint-item.valid {
@@ -464,7 +464,7 @@
     .btn-reset-modern {
         width: 100%;
         padding: 16px 25px;
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         border-radius: 15px;
@@ -509,7 +509,7 @@
 
     /* Link de retorno */
     .back-to-login {
-        color: #8B4513;
+        color: #457b9d;
         text-decoration: none;
         font-weight: 500;
         transition: all 0.3s ease;
@@ -521,7 +521,7 @@
     }
 
     .back-to-login:hover {
-        color: #5D4037;
+        color: #457b9d;
         background: rgba(139, 69, 19, 0.2);
         transform: translateX(-5px);
     }

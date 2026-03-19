@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="coffee-management-container">
@@ -111,13 +111,13 @@
         padding: 2rem;
         max-width: 1400px;
         margin: 0 auto;
-        background: linear-gradient(135deg, #f8f4f0 0%, #f5f1e8 100%);
+        background: linear-gradient(135deg, #f1faee 0%, #f5f1e8 100%);
         min-height: 100vh;
     }
 
     /* Header de la sección */
     .coffee-section-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border-radius: 20px;
         padding: 2.5rem;
         margin-bottom: 2rem;
@@ -182,7 +182,7 @@
         position: absolute;
         width: 60px;
         height: 60px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         top: 10px;
         left: 10px;
@@ -205,7 +205,7 @@
     }
 
     .coffee-table-header {
-        background: linear-gradient(135deg, #5D4037 0%, #3E2723 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #1d3557 100%);
     }
 
     .coffee-table-header th {
@@ -250,7 +250,7 @@
     /* Celdas específicas */
     .product-name {
         font-weight: 600;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .name-wrapper {
@@ -260,7 +260,7 @@
     }
 
     .product-icon {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.2rem;
     }
 
@@ -278,7 +278,7 @@
     }
 
     .product-author {
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .author-wrapper {
@@ -288,7 +288,7 @@
     }
 
     .author-wrapper i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     /* Botones de acción */
@@ -333,7 +333,7 @@
     }
 
     .empty-state h3 {
-        color: #5D4037;
+        color: #457b9d;
         margin-bottom: 1rem;
         font-size: 1.5rem;
     }
@@ -345,7 +345,7 @@
     }
 
     .empty-state .btn {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border: none;
         padding: 12px 30px;
         border-radius: 25px;
@@ -470,7 +470,7 @@
         .coffee-table-row td::before {
             content: attr(data-label);
             font-weight: 600;
-            color: #5D4037;
+            color: #457b9d;
             display: block;
             margin-bottom: 0.25rem;
         }

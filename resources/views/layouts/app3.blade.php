@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 
 <head>
@@ -9,12 +9,12 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --cafe-oscuro: #8B4513;
-            --cafe-medio: #A0522D;
+            --cafe-oscuro: #457b9d;
+            --cafe-medio: #457b9d;
             --cafe-claro: #D2691E;
             --beige: #F5F5DC;
             --crema: #FFF8DC;
-            --marron: #5D4037;
+            --marron: #457b9d;
             --dorado: #D4AF37;
         }
 

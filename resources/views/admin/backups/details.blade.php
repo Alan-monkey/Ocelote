@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="backup-detail-container">
@@ -339,7 +339,7 @@
     .cup-handle {
         width: 25px;
         height: 40px;
-        border: 8px solid #6F4E37;
+        border: 8px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
         position: absolute;
@@ -374,7 +374,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.4;
         animation: float-bean 15s infinite linear;
@@ -430,7 +430,7 @@
     }
 
     .detail-card-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -508,7 +508,7 @@
     .detail-card-footer {
         background: #f8f9fa;
         padding: 25px 30px;
-        border-top: 2px solid #E8D5C0;
+        border-top: 2px solid #a8dadc;
     }
 
     /* Botones de acción superiores */
@@ -539,7 +539,7 @@
     }
 
     .btn-download {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 12px 30px;
         border-radius: 15px;
@@ -565,7 +565,7 @@
         border-radius: 20px;
         overflow: hidden;
         box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        border: 1px solid #E8D5C0;
+        border: 1px solid #a8dadc;
     }
 
     .info-card-header {
@@ -577,7 +577,7 @@
     }
 
     .gradient-primary {
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
     }
 
     .info-card-header i {
@@ -622,7 +622,7 @@
 
     .info-label {
         width: 150px;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         display: flex;
         align-items: center;
@@ -630,7 +630,7 @@
     }
 
     .info-label i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .info-value {
@@ -639,7 +639,7 @@
     }
 
     .highlight {
-        color: #8B4513;
+        color: #457b9d;
         font-weight: 600;
     }
 
@@ -684,7 +684,7 @@
     .user-avatar-large {
         width: 80px;
         height: 80px;
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         border-radius: 50%;
         display: flex;
@@ -700,7 +700,7 @@
     }
 
     .user-name {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 700;
         margin-bottom: 8px;
     }
@@ -714,7 +714,7 @@
     }
 
     .user-email i, .user-id i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     /* Tabla de colecciones */
@@ -725,7 +725,7 @@
 
     .collections-table th {
         background: #f8f9fa;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         padding: 15px;
         text-align: left;
@@ -733,7 +733,7 @@
 
     .collections-table td {
         padding: 12px 15px;
-        border-bottom: 1px solid #E8D5C0;
+        border-bottom: 1px solid #a8dadc;
     }
 
     .collections-table tr:hover td {
@@ -744,7 +744,7 @@
         background: #f8f9fa;
         padding: 4px 10px;
         border-radius: 8px;
-        color: #8B4513;
+        color: #457b9d;
         font-weight: 500;
     }
 
@@ -773,7 +773,7 @@
     }
 
     .total-badge {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         padding: 5px 15px;
         border-radius: 20px;
@@ -813,7 +813,7 @@
     .system-icon {
         width: 50px;
         height: 50px;
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         border-radius: 12px;
         display: flex;
@@ -835,7 +835,7 @@
 
     .system-value {
         display: block;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         font-size: 1.1rem;
     }

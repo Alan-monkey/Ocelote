@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="carrito-container">
@@ -375,7 +375,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .carrito-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Poppins', 'Segoe UI', sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -429,7 +429,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
         position: absolute;
         width: 15px;
         height: 7px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 20s infinite linear;
@@ -485,7 +485,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
 
     /* ===== HEADER ===== */
     .carrito-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -565,8 +565,8 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     }
 
     .carrito-table thead th {
-        background: #f8f4f0;
-        color: #5D4037;
+        background: #f1faee;
+        color: #457b9d;
         font-weight: 600;
         padding: 16px;
         border: none;
@@ -578,7 +578,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
 
     .carrito-table thead th i {
         margin-right: 8px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .carrito-table tbody tr {
@@ -618,12 +618,12 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .producto-img-placeholder {
         width: 70px;
         height: 70px;
-        background: linear-gradient(145deg, #f0e4d5, #e8d5c0);
+        background: linear-gradient(145deg, #f1faee, #a8dadc);
         border-radius: 15px;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: #8B4513;
+        color: #457b9d;
         font-size: 2rem;
     }
 
@@ -650,7 +650,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     /* Precios */
     .precio-cell {
         font-weight: 600;
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.1rem;
     }
 
@@ -663,7 +663,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .total-cell {
         font-size: 1.3rem;
         font-weight: 700;
-        color: #8B4513;
+        color: #457b9d;
         background: linear-gradient(145deg, #fff3e0, #ffe9d4);
         padding: 8px 20px;
         border-radius: 50px;
@@ -675,7 +675,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
         display: flex;
         align-items: center;
         gap: 5px;
-        background: #f8f4f0;
+        background: #f1faee;
         border-radius: 30px;
         padding: 3px;
         width: fit-content;
@@ -686,7 +686,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
         height: 35px;
         border: none;
         background: white;
-        color: #8B4513;
+        color: #457b9d;
         border-radius: 50%;
         display: flex;
         align-items: center;
@@ -697,7 +697,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     }
 
     .btn-cantidad:hover {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         transform: scale(1.1);
     }
@@ -736,7 +736,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
         align-items: center;
         margin-top: 30px;
         padding-top: 20px;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
     }
 
     .actions-left, .actions-right {
@@ -763,8 +763,8 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     }
 
     .btn-seguir {
-        background: #f0e4d5;
-        color: #8B4513;
+        background: #f1faee;
+        color: #457b9d;
         padding: 12px 25px;
         border-radius: 50px;
         text-decoration: none;
@@ -776,7 +776,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     }
 
     .btn-seguir:hover {
-        background: #e8d5c0;
+        background: #a8dadc;
         transform: translateY(-3px);
         box-shadow: 0 10px 20px rgba(139,69,19,0.2);
     }
@@ -802,7 +802,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
 
     /* ===== RESUMEN ===== */
     .carrito-resumen {
-        background: #f8f4f0;
+        background: #f1faee;
         border-radius: 20px;
         padding: 20px;
         margin-top: 30px;
@@ -814,7 +814,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
         display: flex;
         justify-content: space-between;
         padding: 10px 0;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .resumen-item.total {
@@ -823,7 +823,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
         padding-top: 15px;
         font-size: 1.2rem;
         font-weight: 700;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .text-success {
@@ -840,14 +840,14 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .empty-cart-icon {
         width: 120px;
         height: 120px;
-        background: linear-gradient(145deg, #f0e4d5, #e8d5c0);
+        background: linear-gradient(145deg, #f1faee, #a8dadc);
         border-radius: 60px;
         display: flex;
         align-items: center;
         justify-content: center;
         margin: 0 auto 25px;
         font-size: 3.5rem;
-        color: #8B4513;
+        color: #457b9d;
         animation: pulse 2s infinite;
     }
 
@@ -857,7 +857,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     }
 
     .empty-cart h3 {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.8rem;
         margin-bottom: 10px;
     }
@@ -872,7 +872,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
         display: inline-flex;
         align-items: center;
         gap: 10px;
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         padding: 15px 40px;
         border-radius: 50px;
@@ -896,7 +896,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
 
     .header-decoration {
         font-size: 2rem;
-        color: #8B4513;
+        color: #457b9d;
         margin-bottom: 10px;
     }
 
@@ -911,7 +911,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     }
 
     .seccion-header h3 {
-        color: #8B4513;
+        color: #457b9d;
         font-weight: 700;
         margin-bottom: 5px;
     }
@@ -956,12 +956,12 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .mini-placeholder {
         width: 100%;
         height: 100%;
-        background: linear-gradient(145deg, #f0e4d5, #e8d5c0);
+        background: linear-gradient(145deg, #f1faee, #a8dadc);
         display: flex;
         align-items: center;
         justify-content: center;
         font-size: 2.5rem;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .producto-mini-info {
@@ -992,7 +992,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
 
     .btn-agregar-mini {
         width: 100%;
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         border: none;
         padding: 8px;
@@ -1047,12 +1047,12 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .sugerido-placeholder {
         width: 100%;
         height: 100%;
-        background: linear-gradient(145deg, #f0e4d5, #e8d5c0);
+        background: linear-gradient(145deg, #f1faee, #a8dadc);
         display: flex;
         align-items: center;
         justify-content: center;
         font-size: 3rem;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .badge-stock-bajo {
@@ -1100,7 +1100,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .btn-agregar-sugerido {
         width: 40px;
         height: 40px;
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         border: none;
         border-radius: 50%;
@@ -1118,8 +1118,8 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
 
     .btn-ver-mas {
         display: inline-block;
-        background: #f0e4d5;
-        color: #8B4513;
+        background: #f1faee;
+        color: #457b9d;
         padding: 12px 30px;
         border-radius: 50px;
         text-decoration: none;
@@ -1128,7 +1128,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     }
 
     .btn-ver-mas:hover {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         transform: translateY(-3px);
         box-shadow: 0 10px 20px rgba(139,69,19,0.2);
@@ -1169,7 +1169,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .carrito-footer {
         padding: 15px;
         text-align: center;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
     }
 
     .coffee-beans-footer {
@@ -1181,7 +1181,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
     .coffee-beans-footer span {
         width: 12px;
         height: 18px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         transform: rotate(45deg);
         animation: bounce-footer 2s infinite;
@@ -1236,7 +1236,7 @@ document.querySelectorAll('.input-cantidad').forEach(input => {
             position: absolute;
             left: 15px;
             font-weight: 600;
-            color: #8B4513;
+            color: #457b9d;
             text-transform: uppercase;
             font-size: 0.85rem;
         }

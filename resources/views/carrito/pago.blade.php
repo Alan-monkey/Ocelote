@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="pago-efectivo-container">
@@ -340,7 +340,7 @@
     .pago-efectivo-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Poppins', 'Segoe UI', sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -403,7 +403,7 @@
 
     /* Granos de café */
     .coffee-bean {
-        position: absolute; width: 15px; height: 7px; background: #8B4513;
+        position: absolute; width: 15px; height: 7px; background: #457b9d;
         border-radius: 50%; opacity: 0.1; animation: float 20s infinite linear;
         transform: rotate(45deg);
     }
@@ -455,7 +455,7 @@
 
     /* Header de la tarjeta */
     .pago-card-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 20px 25px;
         display: flex;
@@ -576,7 +576,7 @@
     .pago-card-footer {
         padding: 15px;
         text-align: center;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
     }
 
     .coffee-beans-footer {
@@ -611,7 +611,7 @@
 
     /* ===== RESUMEN DEL PEDIDO ===== */
     .resumen-pedido {
-        background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
+        background: linear-gradient(145deg, #f1faee, #f1faee);
         border-radius: 20px;
         padding: 15px;
         margin-bottom: 25px;
@@ -629,17 +629,17 @@
         gap: 8px;
         margin-bottom: 15px;
         padding-bottom: 10px;
-        border-bottom: 2px solid #e8d5c0;
+        border-bottom: 2px solid #a8dadc;
     }
 
     .resumen-header i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.3rem;
     }
 
     .resumen-header h5 {
         margin: 0;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 700;
     }
 
@@ -661,7 +661,7 @@
         justify-content: space-between;
         align-items: center;
         padding: 10px 0;
-        border-bottom: 1px solid #e8d5c0;
+        border-bottom: 1px solid #a8dadc;
     }
 
     .producto-info {
@@ -673,11 +673,11 @@
 
     .producto-nombre {
         font-weight: 600;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .producto-cantidad {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 0.9rem;
         background: white;
         padding: 2px 8px;
@@ -694,7 +694,7 @@
         justify-content: space-between;
         align-items: center;
         padding: 15px 0 5px;
-        border-top: 2px solid #8B4513;
+        border-top: 2px solid #457b9d;
         font-weight: 700;
         font-size: 1.2rem;
     }
@@ -718,11 +718,11 @@
 
     /* ===== SELECTOR DE MESAS ===== */
     .mesas-container {
-        background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
+        background: linear-gradient(145deg, #f1faee, #f1faee);
         border-radius: 20px;
         padding: 20px;
         margin-bottom: 25px;
-        border: 1px solid #e8d5c0;
+        border: 1px solid #a8dadc;
     }
 
     .mesas-header {
@@ -731,12 +731,12 @@
         gap: 10px;
         margin-bottom: 20px;
         padding-bottom: 15px;
-        border-bottom: 2px solid #e8d5c0;
+        border-bottom: 2px solid #a8dadc;
         flex-wrap: wrap;
     }
 
     .mesas-header i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.5rem;
         background: white;
         width: 45px;
@@ -749,14 +749,14 @@
 
     .mesas-header h5 {
         margin: 0;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 700;
         font-size: 1.2rem;
     }
 
     .mesas-subtitulo {
         margin-left: auto;
-        color: #8B4513;
+        color: #457b9d;
         font-size: 0.9rem;
         background: rgba(139, 69, 19, 0.1);
         padding: 5px 12px;
@@ -780,7 +780,7 @@
     .mesa-item {
         aspect-ratio: 1;
         background: white;
-        border: 2px solid #e8d5c0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         display: flex;
         flex-direction: column;
@@ -796,12 +796,12 @@
     .mesa-item:hover:not(.ocupada) {
         transform: translateY(-5px);
         box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-        border-color: #8B4513;
+        border-color: #457b9d;
     }
 
     .mesa-item.seleccionada {
-        background: linear-gradient(135deg, #8B4513, #A0522D);
-        border-color: #8B4513;
+        background: linear-gradient(135deg, #457b9d, #457b9d);
+        border-color: #457b9d;
         transform: scale(1.05);
         box-shadow: 0 10px 20px rgba(139, 69, 19, 0.3);
     }
@@ -831,14 +831,14 @@
 
     .mesa-icono {
         font-size: 2rem;
-        color: #8B4513;
+        color: #457b9d;
         margin-bottom: 5px;
     }
 
     .mesa-numero {
         font-weight: 700;
         font-size: 1.2rem;
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .mesa-estado {
@@ -918,7 +918,7 @@
     }
 
     .puntos-label {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
     }
 
@@ -1034,14 +1034,14 @@
     .form-label-modern {
         display: block;
         margin-bottom: 10px;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         font-size: 1rem;
     }
 
     .form-label-modern i {
         margin-right: 8px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .input-efectivo-wrapper {
@@ -1055,7 +1055,7 @@
         left: 20px;
         font-size: 1.5rem;
         font-weight: 600;
-        color: #8B4513;
+        color: #457b9d;
         z-index: 2;
     }
 
@@ -1069,7 +1069,7 @@
     .input-efectivo {
         width: 100%;
         padding: 15px 15px 15px 50px;
-        border: 2px solid #e8d5c0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1.8rem;
         font-weight: 700;
@@ -1105,7 +1105,7 @@
     }
 
     .efectivo-indicador i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     /* ===== CALCULADORA ===== */
@@ -1114,11 +1114,11 @@
         border-radius: 20px;
         overflow: hidden;
         margin-bottom: 25px;
-        border: 1px solid #e8d5c0;
+        border: 1px solid #a8dadc;
     }
 
     .calculadora-header {
-        background: linear-gradient(145deg, #f0e4d5, #e8d5c0);
+        background: linear-gradient(145deg, #f1faee, #a8dadc);
         padding: 12px 15px;
         display: flex;
         align-items: center;
@@ -1132,13 +1132,13 @@
     }
 
     .calculadora-header i {
-        color: #8B4513;
+        color: #457b9d;
         font-size: 1.3rem;
     }
 
     .calculadora-header h5 {
         margin: 0;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
     }
 
@@ -1208,7 +1208,7 @@
 
     .numero-btn {
         padding: 12px 5px;
-        background: linear-gradient(145deg, #8B4513, #A0522D);
+        background: linear-gradient(145deg, #457b9d, #457b9d);
         color: white;
         border: none;
         border-radius: 12px;
@@ -1469,13 +1469,13 @@
 
     .confirmacion-title {
         text-align: center;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 700;
         margin-bottom: 20px;
     }
 
     .confirmacion-detalles {
-        background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
+        background: linear-gradient(145deg, #f1faee, #f1faee);
         border-radius: 15px;
         padding: 20px;
     }
@@ -1484,7 +1484,7 @@
         display: flex;
         justify-content: space-between;
         padding: 10px 0;
-        border-bottom: 1px solid #e8d5c0;
+        border-bottom: 1px solid #a8dadc;
     }
 
     .detalle-row:last-child {
@@ -1500,7 +1500,7 @@
     }
 
     .detalle-label {
-        color: #5D4037;
+        color: #457b9d;
     }
 
     .detalle-valor {
@@ -1609,13 +1609,13 @@
 
 .barra-label {
     font-weight: 700;
-    color: #8B4513;
+    color: #457b9d;
 }
 
 /* TIPOS DE MESAS */
 .mesa-item {
     background: white;
-    border: 2px solid #e8d5c0;
+    border: 2px solid #a8dadc;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -1649,14 +1649,14 @@
 /* Hover */
 .mesa-item:hover {
     transform: scale(1.05);
-    border-color: #8B4513;
+    border-color: #457b9d;
 }
 
 /* Seleccionada */
 .mesa-item.seleccionada {
-    background: linear-gradient(135deg, #8B4513, #A0522D);
+    background: linear-gradient(135deg, #457b9d, #457b9d);
     color: white;
-    border-color: #8B4513;
+    border-color: #457b9d;
 }
 
 .mesa-item.seleccionada .mesa-estado {

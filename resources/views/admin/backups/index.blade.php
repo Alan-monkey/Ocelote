@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="backups-container">
@@ -494,7 +494,7 @@ function showDeleteModal(filename) {
     .backups-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Segoe UI', system-ui, sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -593,7 +593,7 @@ function showDeleteModal(filename) {
         position: absolute;
         width: 15px;
         height: 7px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 20s infinite linear;
@@ -643,7 +643,7 @@ function showDeleteModal(filename) {
     }
 
     .backups-card-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -737,7 +737,7 @@ function showDeleteModal(filename) {
     }
 
     .btn-new-backup {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
     }
 
@@ -753,19 +753,19 @@ function showDeleteModal(filename) {
 
     /* ===== CARD DE USUARIO ===== */
     .user-info-card {
-        background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
+        background: linear-gradient(145deg, #f1faee, #f1faee);
         border-radius: 20px;
         padding: 1.2rem 1.8rem;
         display: flex;
         align-items: center;
         gap: 15px;
-        border-left: 6px solid #8B4513;
+        border-left: 6px solid #457b9d;
         box-shadow: 0 5px 15px rgba(139, 69, 19, 0.1);
     }
 
     .user-info-icon {
         font-size: 2.5rem;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .user-info-content {
@@ -780,7 +780,7 @@ function showDeleteModal(filename) {
 
     .user-info-name {
         font-weight: 700;
-        color: #8B4513;
+        color: #457b9d;
         margin-right: 8px;
     }
 
@@ -797,8 +797,8 @@ function showDeleteModal(filename) {
     }
 
     .modern-table thead th {
-        background: linear-gradient(145deg, #f8f4f0, #f0e8e0);
-        color: #5D4037;
+        background: linear-gradient(145deg, #f1faee, #f1faee);
+        color: #457b9d;
         font-weight: 600;
         padding: 16px;
         border: none;
@@ -836,7 +836,7 @@ function showDeleteModal(filename) {
 
     .file-icon {
         font-size: 2rem;
-        color: #8B4513;
+        color: #457b9d;
         opacity: 0.7;
     }
 
@@ -907,7 +907,7 @@ function showDeleteModal(filename) {
     .user-avatar {
         width: 40px;
         height: 40px;
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         border-radius: 50%;
         display: flex;
@@ -1006,13 +1006,13 @@ function showDeleteModal(filename) {
     }
 
     .empty-state i {
-        color: #8B4513;
+        color: #457b9d;
         opacity: 0.3;
         font-size: 3.5rem;
     }
 
     .empty-state h5 {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         margin: 15px 0 5px;
     }
@@ -1088,7 +1088,7 @@ function showDeleteModal(filename) {
     }
 
     .form-control {
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 14px;
         padding: 14px 18px;
         transition: all 0.3s ease;
@@ -1096,7 +1096,7 @@ function showDeleteModal(filename) {
     }
 
     .form-control:focus {
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.15);
     }
 
@@ -1115,7 +1115,7 @@ function showDeleteModal(filename) {
     }
 
     .btn-primary {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         border: none;
         padding: 12px 28px;
         border-radius: 14px;

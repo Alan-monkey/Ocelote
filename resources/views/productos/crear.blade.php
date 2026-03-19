@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 
 <div class="producto-create-container">
@@ -201,7 +201,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .producto-create-container {
         position: relative;
         min-height: 100vh;
-        background: linear-gradient(145deg, #faf0e6 0%, #f5e6d3 100%);
+        background: linear-gradient(145deg, #f1faee 0%, #f5e6d3 100%);
         font-family: 'Poppins', 'Segoe UI', sans-serif;
         padding: 20px 0;
         overflow-x: hidden;
@@ -299,7 +299,7 @@ document.addEventListener('DOMContentLoaded', function() {
         position: absolute;
         width: 15px;
         height: 7px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.1;
         animation: float 20s infinite linear;
@@ -362,7 +362,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     /* Header de la tarjeta */
     .producto-card-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -439,7 +439,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .producto-card-footer {
         padding: 15px;
         text-align: center;
-        border-top: 2px dashed #e8d5c0;
+        border-top: 2px dashed #a8dadc;
     }
 
     .coffee-beans-footer {
@@ -451,7 +451,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .coffee-beans-footer span {
         width: 12px;
         height: 18px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         transform: rotate(45deg);
         animation: bounce-footer 2s infinite;
@@ -475,7 +475,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .form-label-modern {
         display: block;
         margin-bottom: 10px;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         font-size: 0.95rem;
         text-transform: uppercase;
@@ -484,7 +484,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     .form-label-modern i {
         margin-right: 8px;
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .input-wrapper-modern {
@@ -494,17 +494,17 @@ document.addEventListener('DOMContentLoaded', function() {
     .form-control-modern {
         width: 100%;
         padding: 14px 20px;
-        border: 2px solid #e8d5c0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1rem;
         transition: all 0.3s ease;
         background: white;
-        color: #3E2723;
+        color: #1d3557;
     }
 
     .form-control-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
     }
 
@@ -519,7 +519,7 @@ document.addEventListener('DOMContentLoaded', function() {
         left: 50%;
         width: 0;
         height: 3px;
-        background: linear-gradient(90deg, #8B4513, #C97C5D);
+        background: linear-gradient(90deg, #457b9d, #a8dadc);
         transition: all 0.3s ease;
         transform: translateX(-50%);
         border-radius: 3px;
@@ -548,12 +548,12 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     .file-input-button-modern {
-        background: linear-gradient(145deg, #f0e4d5, #e8d5c0);
-        border: 2px dashed #8B4513;
+        background: linear-gradient(145deg, #f1faee, #a8dadc);
+        border: 2px dashed #457b9d;
         border-radius: 15px;
         padding: 25px;
         text-align: center;
-        color: #8B4513;
+        color: #457b9d;
         font-weight: 500;
         transition: all 0.3s ease;
         display: flex;
@@ -564,9 +564,9 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     .file-input-button-modern:hover {
-        background: #e8d5c0;
-        border-color: #8B4513;
-        color: #8B4513;
+        background: #a8dadc;
+        border-color: #457b9d;
+        color: #457b9d;
         transform: translateY(-2px);
         box-shadow: 0 10px 20px rgba(139, 69, 19, 0.2);
     }
@@ -578,7 +578,7 @@ document.addEventListener('DOMContentLoaded', function() {
     .form-text-modern {
         display: block;
         margin-top: 8px;
-        color: #B2967D;
+        color: #a8dadc;
         font-size: 0.9rem;
         display: flex;
         align-items: center;
@@ -646,7 +646,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     /* ===== BOTÓN DE ENVÍO ===== */
     .btn-submit-modern {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         border-radius: 15px;

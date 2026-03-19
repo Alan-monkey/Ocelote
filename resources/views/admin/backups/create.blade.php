@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 <div class="backup-create-container">
@@ -300,7 +300,7 @@
     .cup-handle {
         width: 25px;
         height: 40px;
-        border: 8px solid #6F4E37;
+        border: 8px solid #457b9d;
         border-left: none;
         border-radius: 0 20px 20px 0;
         position: absolute;
@@ -335,7 +335,7 @@
         position: absolute;
         width: 20px;
         height: 10px;
-        background: #8B4513;
+        background: #457b9d;
         border-radius: 50%;
         opacity: 0.4;
         animation: float-bean 15s infinite linear;
@@ -394,7 +394,7 @@
     }
 
     .create-card-header {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         padding: 25px 30px;
         display: flex;
@@ -474,13 +474,13 @@
     .form-label-modern {
         display: block;
         margin-bottom: 10px;
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         font-size: 1rem;
     }
 
     .form-label-modern i {
-        color: #8B4513;
+        color: #457b9d;
         margin-right: 8px;
     }
 
@@ -491,7 +491,7 @@
     .form-control-modern {
         width: 100%;
         padding: 16px 20px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1rem;
         background: white;
@@ -500,7 +500,7 @@
 
     .form-control-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
     }
 
@@ -510,7 +510,7 @@
         left: 50%;
         width: 0;
         height: 3px;
-        background: linear-gradient(90deg, #8B4513, #C97C5D);
+        background: linear-gradient(90deg, #457b9d, #a8dadc);
         transition: all 0.3s ease;
         transform: translateX(-50%);
         border-radius: 3px;
@@ -522,7 +522,7 @@
 
     .form-text-modern {
         margin-top: 8px;
-        color: #B2967D;
+        color: #a8dadc;
         font-size: 0.9rem;
         display: flex;
         align-items: center;
@@ -532,7 +532,7 @@
     /* Colecciones */
     .collections-container {
         background: white;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 20px;
         padding: 20px;
     }
@@ -560,14 +560,14 @@
     }
 
     .collection-checkbox {
-        accent-color: #8B4513;
+        accent-color: #457b9d;
         width: 18px;
         height: 18px;
         margin-right: 10px;
     }
 
     .collection-label {
-        color: #5D4037;
+        color: #457b9d;
         cursor: pointer;
         display: flex;
         align-items: center;
@@ -575,7 +575,7 @@
     }
 
     .collection-label i {
-        color: #8B4513;
+        color: #457b9d;
     }
 
     .collections-toolbar {
@@ -586,8 +586,8 @@
 
     .btn-toolbar {
         background: white;
-        border: 2px solid #8B4513;
-        color: #8B4513;
+        border: 2px solid #457b9d;
+        color: #457b9d;
         padding: 8px 16px;
         border-radius: 12px;
         font-size: 0.9rem;
@@ -599,7 +599,7 @@
     }
 
     .btn-toolbar:hover {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         transform: translateY(-2px);
     }
@@ -612,7 +612,7 @@
     .form-select-modern {
         width: 100%;
         padding: 16px 20px;
-        border: 2px solid #E8D5C0;
+        border: 2px solid #a8dadc;
         border-radius: 15px;
         font-size: 1rem;
         background: white;
@@ -623,7 +623,7 @@
 
     .form-select-modern:focus {
         outline: none;
-        border-color: #8B4513;
+        border-color: #457b9d;
         box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
     }
 
@@ -632,7 +632,7 @@
         right: 20px;
         top: 50%;
         transform: translateY(-50%);
-        color: #8B4513;
+        color: #457b9d;
         pointer-events: none;
     }
 
@@ -655,7 +655,7 @@
     .checkbox-custom {
         width: 24px;
         height: 24px;
-        border: 2px solid #8B4513;
+        border: 2px solid #457b9d;
         border-radius: 8px;
         position: relative;
         transition: all 0.3s ease;
@@ -676,7 +676,7 @@
     }
 
     .styled-checkbox:checked + .checkbox-label .checkbox-custom {
-        background: #8B4513;
+        background: #457b9d;
     }
 
     .styled-checkbox:checked + .checkbox-label .checkbox-custom::after {
@@ -684,12 +684,12 @@
     }
 
     .checkbox-text {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 500;
     }
 
     .checkbox-text i {
-        color: #8B4513;
+        color: #457b9d;
         margin-right: 5px;
     }
 
@@ -762,7 +762,7 @@
     }
 
     .btn-create {
-        background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        background: linear-gradient(135deg, #457b9d 0%, #457b9d 100%);
         color: white;
         border: none;
         padding: 14px 30px;
@@ -839,7 +839,7 @@
     }
 
     .section-title {
-        color: #5D4037;
+        color: #457b9d;
         font-weight: 600;
         margin-bottom: 15px;
         display: flex;
@@ -864,7 +864,7 @@
     }
 
     .badge-format {
-        background: #8B4513;
+        background: #457b9d;
         color: white;
         padding: 4px 10px;
         border-radius: 8px;
@@ -875,13 +875,13 @@
     }
 
     .format-desc {
-        color: #5D4037;
+        color: #457b9d;
         font-size: 0.9rem;
     }
 
     .info-divider {
         height: 2px;
-        background: linear-gradient(90deg, transparent, #E8D5C0, transparent);
+        background: linear-gradient(90deg, transparent, #a8dadc, transparent);
         margin: 20px 0;
     }
 
@@ -909,7 +909,7 @@
     }
 
     .tip-bubble {
-        background: linear-gradient(135deg, #8B4513, #A0522D);
+        background: linear-gradient(135deg, #457b9d, #457b9d);
         color: white;
         padding: 15px;
         border-radius: 15px;
